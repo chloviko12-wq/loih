@@ -1,0 +1,315 @@
+[17:41:20] [main/INFO]: ModLauncher running: args [--username, Myhamorich228, --version, north, --gameDir, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north, --assetsDir, C:\Users\Alexey\AppData\Roaming\.minecraft\assets, --assetIndex, 17, --uuid, 2624a2e5c88348a89bb740f14ada94e2, --accessToken, ❄❄❄❄❄❄❄❄, --clientId, null, --xuid, null, --userType, mojang, --versionType, modified, --width, 925, --height, 530, --fml.neoForgeVersion, 21.1.268, --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430, --launchTarget, forgeclient]
+[17:41:20] [main/INFO]: JVM identified as Microsoft OpenJDK 64-Bit Server VM 21.0.7+6-LTS
+[17:41:20] [main/INFO]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.7 by Microsoft; OS Windows 10 arch amd64 version 10.0
+[17:41:21] [main/INFO]: Loading ImmediateWindowProvider fmlearlywindow
+[17:41:21] [main/INFO]: Trying GL version 4.6
+[17:41:21] [main/INFO]: Requested GL version 4.6 got version 4.6
+[17:41:22] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/C:/Users/Alexey/AppData/Roaming/.minecraft/libraries/net/fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/sponge-mixin-0.16.4+mixin.0.8.7.jar%23121!/ Service=ModLauncher Env=CLIENT
+[17:41:22] [pool-2-thread-1/INFO]: GL info: NVIDIA GeForce RTX 4060 Ti/PCIe/SSE2 GL version 4.6.0 NVIDIA 610.88, NVIDIA Corporation
+[17:41:22] [main/INFO]: Found mod file "client-1.21.1-20240808.144430-srg.jar" [locator: production client provider +net.neoforged:neoforge:21.1.268:client]
+[17:41:22] [main/INFO]: Found mod file "neoforge-21.1.268-universal.jar" [locator: PathBasedLocator[name=neoforge, paths=[C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\net\neoforged\neoforge\21.1.268\neoforge-21.1.268-universal.jar]], reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "aeronauticscompat-1.1.3.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "aeroworks-1.5.0.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "appleskin-neoforge-mc1.21-3.0.9.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "BetterF3-11.0.3-NeoForge-1.21.1 (1).jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "cbc_at_Neoforge_1.21.1_0.1.4c.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "CBCmoreshells-1.5.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "cloth-config-15.0.166-neoforge.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "cmparallelpipes-neoforge-2.0.2.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "create-1.21.1-6.0.10 (5).jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "create-aeronautics-bundled-1.21.1-1.3.3.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "create-aeronautics-lift-patch-1.1.0.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "create-circuit-board-1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "create-stockmarket-1.1.1+mc1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "create_aeronautics_transmission_linkage-0.2.9.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "create_connected-1.3.4-mc1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "create_copper_and_zinc-2.0.0-neoforge-1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "create_power_loader-2.0.5-mc1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "create_radar-5.1.3-1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "create_sky_village-0.0.38 NeoForge 1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "create_tweaked_controllers-1.21.1-1.2.7.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "create_ultimate_factory-2.2.4-neoforge-1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "createbigcannons-5.11.7+mc.1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "createdeco-2.1.3.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "createdeliveryrequired-1.0.2.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "createdieselgenerators-1.21.1-1.3.16.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "createliquidfuel-3.0.0-1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "createpropulsion-2.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "createredstonelinkgui-1.21.1-1.9.3.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge (1).jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "entity_texture_features-7.2.10-1.21-neoforge.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "escalated-1.3.2+mc.1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "etched-5.1.0 (4) (1).jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "interiors-1.21.1-neoforge-0.6.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "jei-1.21.1-neoforge-19.76.1.484.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "kaleidoscopetavern-1.2.0-neoforge+mc1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "kubejs-neoforge-2101.7.2-build.381.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "ldlib2-neoforge-1.21.1-2.2.50-all.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found gamelibrary file "mezz_config-1.21.1-neoforge-0.7.5-standalone.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "pipesnphysics-3.4.0.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "ponderjs-neoforge-1.21.1-2.4.0 (1).jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "ragdollified-neoforge-1.21.1-1.2.2.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "ragdollifiedpc-neoforge-1.21.1-0.2.3-BETA.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "ragdollifiedreactions-neoforge-1.21.1-0.1.3-BETA.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "rhino-2101.2.7-build.85.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "sable-neoforge-1.21.1-2.0.6.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "tacz-neoforge-1.21.1-1.2.0-hotfix2.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "tfmg-1.21.1-1.3.3a-community.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "voicechat-neoforge-1.21.1-2.6.22.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "VulkanMod-Reforged-0.3.5-ALPHA+1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "xaerominimap-neoforge-1.21.1-26.6.0.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "xaeroworldmap-neoforge-1.21.1-1.47.0.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "zarith-neoforge-1.21.1-0.4.0.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:23] [main/INFO]: Found 43 dependencies adding them to mods collection
+[17:41:23] [main/INFO]: Found gamelibrary file "mixinextras-neoforge-0.5.5.jar" [parent: neoforge-21.1.268-universal.jar, locator: jarinjar, reader: mod manifest]
+[17:41:23] [main/INFO]: Found library file "luaj-core-3.0.8-figura.jar" [parent: tacz-neoforge-1.21.1-1.2.0-hotfix2.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "jlayer-1.0.3.jar" [parent: etched-5.1.0 (4) (1).jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found gamelibrary file "dev.ryanhcode.sable.sable-sable_rapier-1.21.1-2.0.6.jar" [parent: sable-neoforge-1.21.1-2.0.6.jar, locator: jarinjar, reader: mod manifest]
+[17:41:23] [main/INFO]: Found library file "glsl-processor-0.2.3.jar" [parent: veil-neoforge-1.21.1-4.3.2.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found mod file "ponder-neoforge-1.0.82+mc1.21.1.jar" [parent: create-1.21.1-6.0.10 (5).jar, locator: jarinjar, reader: mod manifest]
+[17:41:23] [main/INFO]: Found library file "net.neoforged.neoforge-coremods-21.1.268.jar" [parent: neoforge-21.1.268-universal.jar, locator: jarinjar, reader: mod manifest]
+[17:41:23] [main/INFO]: Found library file "lwjgl-shaderc-3.3.3-natives-windows.jar" [parent: VulkanMod-Reforged-0.3.5-ALPHA+1.21.1.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "mae-1.1.4.jar" [parent: simplebedrockmodel-2.6.4-neoforge-mc1.21.1.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "bcel-6.6.1.jar" [parent: tacz-neoforge-1.21.1-1.2.0-hotfix2.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found mod file "dev.eriksonn.aeronautics.aeronautics-neoforge-1.21.1-1.3.3.jar" [parent: create-aeronautics-bundled-1.21.1-1.3.3.jar, locator: jarinjar, reader: mod manifest]
+[17:41:23] [main/INFO]: Found library file "luaj-jse-3.0.8-figura.jar" [parent: tacz-neoforge-1.21.1-1.2.0-hotfix2.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found mod file "xaerolib-neoforge-1.21.1-1.7.3.jar" [parent: xaeroworldmap-neoforge-1.21.1-1.47.0.jar, locator: jarinjar, reader: mod manifest]
+[17:41:23] [main/INFO]: Found library file "lwjgl-vma-3.3.3-natives-macos-arm64.jar" [parent: VulkanMod-Reforged-0.3.5-ALPHA+1.21.1.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "kotlin-stdlib-2.1.20.jar" [parent: ldlib2-neoforge-1.21.1-2.2.50-all.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found mod file "sable-companion-common-1.21.1-1.6.0.jar" [parent: createdieselgenerators-1.21.1-1.3.16.jar, locator: jarinjar, reader: mod manifest]
+[17:41:23] [main/INFO]: Found library file "lwjgl-vulkan-3.3.3-natives-macos-arm64.jar" [parent: VulkanMod-Reforged-0.3.5-ALPHA+1.21.1.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found mod file "flywheel-neoforge-1.21.1-1.0.6.jar" [parent: create-1.21.1-6.0.10 (5).jar, locator: jarinjar, reader: mod manifest]
+[17:41:23] [main/INFO]: Found mod file "simplebedrockmodel-2.6.4-neoforge-mc1.21.1.jar" [parent: tacz-neoforge-1.21.1-1.2.0-hotfix2.jar, locator: jarinjar, reader: mod manifest]
+[17:41:23] [main/INFO]: Found library file "commons-math3-3.6.1.jar" [parent: tacz-neoforge-1.21.1-1.2.0-hotfix2.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "yoga-1.0.0.jar" [parent: ldlib2-neoforge-1.21.1-2.2.50-all.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "taffy-1.1.5.jar" [parent: ldlib2-neoforge-1.21.1-2.2.50-all.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "lwjgl-shaderc-3.3.3.jar" [parent: VulkanMod-Reforged-0.3.5-ALPHA+1.21.1.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "lwjgl-shaderc-3.3.3-natives-linux.jar" [parent: VulkanMod-Reforged-0.3.5-ALPHA+1.21.1.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found mod file "veil-neoforge-1.21.1-4.3.2.jar" [parent: sable-neoforge-1.21.1-2.0.6.jar, locator: jarinjar, reader: mod manifest]
+[17:41:23] [main/INFO]: Found mod file "dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.3.3.jar" [parent: create-aeronautics-bundled-1.21.1-1.3.3.jar, locator: jarinjar, reader: mod manifest]
+[17:41:23] [main/INFO]: Found library file "lwjgl-vulkan-3.3.3.jar" [parent: VulkanMod-Reforged-0.3.5-ALPHA+1.21.1.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "lwjgl-vma-3.3.3-natives-linux.jar" [parent: VulkanMod-Reforged-0.3.5-ALPHA+1.21.1.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "lwjgl-vma-3.3.3-natives-macos.jar" [parent: VulkanMod-Reforged-0.3.5-ALPHA+1.21.1.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "commonmark-0.24.0.jar" [parent: create-stockmarket-1.1.1+mc1.21.1.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "lwjgl-vma-3.3.3.jar" [parent: VulkanMod-Reforged-0.3.5-ALPHA+1.21.1.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found mod file "better-advanced-tooltips-2101.1.0-build.1.jar" [parent: kubejs-neoforge-2101.7.2-build.381.jar, locator: jarinjar, reader: mod manifest]
+[17:41:23] [main/INFO]: Found library file "battery-2.0.0.jar" [parent: dynamic-fps-3.11.4+minecraft-1.21.0-neoforge (1).jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "molang-compiler-3.1.1.19.jar" [parent: veil-neoforge-1.21.1-4.3.2.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "lwjgl-vulkan-3.3.3-natives-macos.jar" [parent: VulkanMod-Reforged-0.3.5-ALPHA+1.21.1.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "lwjgl-shaderc-3.3.3-natives-macos-arm64.jar" [parent: VulkanMod-Reforged-0.3.5-ALPHA+1.21.1.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "animated-gif-lib-for-java-animated-gif-lib-1.7.jar" [parent: kubejs-neoforge-2101.7.2-build.381.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found gamelibrary file "Registrate-MC1.21-1.3.0+67.jar" [parent: create-1.21.1-6.0.10 (5).jar, locator: jarinjar, reader: mod manifest]
+[17:41:23] [main/INFO]: Found library file "lwjgl-vma-3.3.3-natives-windows.jar" [parent: VulkanMod-Reforged-0.3.5-ALPHA+1.21.1.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "tiny-java-server-1.0.0-build.33.jar" [parent: kubejs-neoforge-2101.7.2-build.381.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found mod file "dev.ryanhcode.offroad.offroad-neoforge-1.21.1-1.3.3.jar" [parent: create-aeronautics-bundled-1.21.1-1.3.3.jar, locator: jarinjar, reader: mod manifest]
+[17:41:23] [main/INFO]: Found mod file "mezz_config-1.21.1-neoforge-0.7.5.jar" [parent: mezz_config-1.21.1-neoforge-0.7.5-standalone.jar, locator: jarinjar, reader: mod manifest]
+[17:41:23] [main/INFO]: Found library file "lwjgl-shaderc-3.3.3-natives-macos.jar" [parent: VulkanMod-Reforged-0.3.5-ALPHA+1.21.1.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		AeronauticsCompat 1.1.3 (aeronauticscompat)
+		AppleSkin 3.0.9+mc1.21 (appleskin)
+		Better Advanced Tooltips 2101.1.0-build.1 (betteradvancedtooltips)
+		BetterF3 11.0.3 (betterf3)
+		CBC Advanced Technology 0.1.4c-1.21.1 (cbc_at)
+		CBC Enhanced Shells 1.5.1 (cbc_enhanced_shells)
+		Cloth Config v15 API 15.0.166 (cloth_config)
+		Create 6.0.10 (create)
+		Create Aeronautics 1.3.3 (aeronautics_bundled)
+		Create Aeronautics 1.3.3 (aeronautics)
+		Create Aeronautics Lift Fix 1.0.0 (ldfix)
+		Create Aeronautics: Delivery Required 1.0.2 (createdeliveryrequired)
+		Create Aeronautics: Transmission & Linkage 0.2.9 (aeronautics_utility_objects)
+		Create Big Cannons 5.11.7 (createbigcannons)
+		Create Deco 2.1.3 (createdeco)
+		Create Diesel Generators 1.21.1-1.3.16 (createdieselgenerators)
+		Create Liquid Fuel 3.0.0-1.21.1 (createliquidfuel)
+		Create More: Parallel Pipes 2.0.2 (cmparallelpipes)
+		Create Offroad 1.3.3 (offroad)
+		Create Pipes n Physics 3.4.0 (pipesnphysics)
+		Create Propulsion: Simulated 2.1 (createpropulsion)
+		Create Simulated 1.3.3 (simulated)
+		Create Tweaked Controllers 1.21.1-1.2.7 (create_tweaked_controllers)
+		Create: Aeroworks 1.5.0 (aeroworks)
+		Create: Circuit Board 1.0.0 (createcircuitboard)
+		Create: Connected 1.3.4-mc1.21.1 (create_connected)
+		Create: Copper and Zinc 2.0.0 (create_copper_and_zinc)
+		Create: Escalated 1.3.2 (escalated)
+		Create: Interiors 0.6.1 (interiors)
+		Create: Power Loader 2.0.5-mc1.21.1 (create_power_loader)
+		Create: Radars 5.1.3-1.21.1 (create_radar)
+		Create: Redstone Link GUI 1.21.1-1.9.3 (createredstonelinkgui)
+		Create: Sky Village 0.0.38 (create_sky_village)
+		Create: Stock Market 1.1.1 (stockmarket)
+		Create: The Factory Must Grow 1.3.3a-community (tfmg)
+		Create: Ultimate Factory 2.2.4 (create_ultimate_factory)
+		Dynamic FPS 3.11.4 (dynamic_fps)
+		Entity Texture Features 7.2.10 (entity_texture_features)
+		Etched 5.1.0 (etched)
+		Flywheel 1.0.6 (flywheel)
+		Just Enough Items 19.76.1.484 (jei)
+		Kaleidoscope Tavern 1.2.0-neoforge+mc1.21.1 (kaleidoscope_tavern)
+		KubeJS 2101.7.2-build.381 (kubejs)
+		LowDragLib2 2.2.50 (ldlib2)
+		MezzConfig 0.7.5 (mezz_config)
+		Minecraft 1.21.1 (minecraft)
+		NeoForge 21.1.268 (neoforge)
+		Ponder 1.0.82+mc1.21.1 (ponder)
+		PonderJS 1.21.1-2.4.0 (ponderjs)
+		Ragdollified 1.2.2 (ragdollified)
+		Ragdollified Player Corpse 0.2.3-BETA (ragdollifiedpc)
+		Ragdollified Reactions 0.1.3-BETA (ragdollifiedreactions)
+		Rhino 2101.2.7-build.85 (rhino)
+		Ritchie's Projectile Library 2.1.2 (ritchiesprojectilelib)
+		Sable 2.0.6 (sable)
+		Sable Companion 1.6.0 (sablecompanion)
+		Simple Voice Chat 1.21.1-2.6.22 (voicechat)
+		SimpleBedrockModel 2.6.4-neoforge-mc1.21.1 (simplebedrockmodel)
+		Timeless & Classics Guns: Zero 1.2.0-hotfix2 (tacz)
+		Veil 4.3.2 (veil)
+		VulkanMod Reforged 0.3.5-ALPHA+1.21.1 (vulkanmod)
+		Xaero's Minimap 26.6.0 (xaerominimap)
+		Xaero's World Map 1.47.0 (xaeroworldmap)
+		XaeroLib 1.7.3 (xaerolib)
+		Zarith 0.4.0 (zarith)
+[17:41:23] [main/INFO]: Loading coremod script-engine for [xaeroworldmap, xaerominimap]
+[17:41:24] [main/INFO]: Compatibility level set to JAVA_17
+[17:41:24] [main/INFO]: Compatibility level set to JAVA_18
+[17:41:24] [main/INFO]: Compatibility level set to JAVA_21
+[17:41:24] [main/INFO]: Launching target 'forgeclient' with arguments [--version, north, --gameDir, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north, --assetsDir, C:\Users\Alexey\AppData\Roaming\.minecraft\assets, --uuid, 2624a2e5c88348a89bb740f14ada94e2, --username, Myhamorich228, --assetIndex, 17, --accessToken, ❄❄❄❄❄❄❄❄, --clientId, null, --xuid, null, --userType, mojang, --versionType, modified, --width, 925, --height, 530]
+[17:41:24] [main/WARN]: Reference map 'create_tweaked_controllers.refmap.json' for create_tweaked_controllers.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'aeronautics.refmap.json' for aeronautics.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'xaerolib.refmap.json' for xaerolib.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'tacz.refmap.json' for tacz.compat.acceleratedrendering.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'kaleidoscope_tavern.refmap.json' for kaleidoscope_tavern.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'xaeroworldmap.refmap.json' for xaeroworldmap.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'simulated.refmap.json' for simulated.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'createdieselgenerators.refmap.json' for createdieselgenerators.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'offroad.refmap.json' for offroad.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'create_connected.refmap.json' for create_connected.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'vulkanmod.refmap.json' for vulkanmod.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'tfmg.refmap.json' for tfmg.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/INFO]: Using Vanilla renderer mixins
+[17:41:24] [main/INFO]: Using Vanilla renderer mixins
+[17:41:24] [main/WARN]: Reference map 'pipesnphysics.refmap.json' for pipesnphysics.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'pipesnphysics.refmap.json' for pipesnphysics.sable.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'simplebedrockmodel.refmap.json' for simplebedrockmodel.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'xaerominimap.refmap.json' for xaerohud.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'xaerominimap.refmap.json' for xaerominimap.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'CreateLiquidFuel.refmap.json' for createliquidfuel.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:25] [main/WARN]: Reference map 'createradar.refmap.json' for create_radar.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:25] [main/WARN]: Reference map 'create_power_loader.refmap.json' for create_power_loader.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:25] [main/WARN]: Reference map 'createpropulsion.refmap.json' for createpropulsion.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:25] [main/WARN]: Error loading class: xfacthd/framedblocks/common/blockentity/doubled/slab/FramedAdjustableDoubleBlockEntity (java.lang.ClassNotFoundException: xfacthd.framedblocks.common.blockentity.doubled.slab.FramedAdjustableDoubleBlockEntity)
+[17:41:25] [main/WARN]: @Mixin target xfacthd.framedblocks.common.blockentity.doubled.slab.FramedAdjustableDoubleBlockEntity was not found createbigcannons.mixins.json:compat.framedblocks.FramedAdjustableDoubleBlockEntityAccessor from mod createbigcannons
+[17:41:25] [main/WARN]: Error loading class: net/irisshaders/iris/pipeline/PipelineManager (java.lang.ClassNotFoundException: net.irisshaders.iris.pipeline.PipelineManager)
+[17:41:25] [main/WARN]: @Mixin target net.irisshaders.iris.pipeline.PipelineManager was not found veil.neoforge.mixins.json:client.perspective.iris.PipelineManagerMixin from mod veil
+[17:41:25] [main/WARN]: Error loading class: com/copycatsplus/copycats/content/copycat/slab/CopycatSlabBlock (java.lang.ClassNotFoundException: com.copycatsplus.copycats.content.copycat.slab.CopycatSlabBlock)
+[17:41:25] [main/WARN]: @Mixin target com.copycatsplus.copycats.content.copycat.slab.CopycatSlabBlock was not found create_connected.mixins.json:compat.CopycatBlockMixin from mod create_connected
+[17:41:25] [main/WARN]: Error loading class: com/copycatsplus/copycats/content/copycat/board/CopycatBoardBlock (java.lang.ClassNotFoundException: com.copycatsplus.copycats.content.copycat.board.CopycatBoardBlock)
+[17:41:25] [main/WARN]: @Mixin target com.copycatsplus.copycats.content.copycat.board.CopycatBoardBlock was not found create_connected.mixins.json:compat.CopycatBlockMixin from mod create_connected
+[17:41:25] [main/WARN]: Error loading class: me/jellysquid/mods/lithium/common/ai/pathing/PathNodeDefaults (java.lang.ClassNotFoundException: me.jellysquid.mods.lithium.common.ai.pathing.PathNodeDefaults)
+[17:41:25] [main/WARN]: Error loading class: org/mesdag/thr_dim_particle/client/TDPClient (java.lang.ClassNotFoundException: org.mesdag.thr_dim_particle.client.TDPClient)
+[17:41:25] [main/WARN]: Error loading class: org/mesdag/thr_dim_particle/client/TDPRenderType (java.lang.ClassNotFoundException: org.mesdag.thr_dim_particle.client.TDPRenderType)
+[17:41:25] [main/WARN]: Error loading class: gg/essential/gui/common/UI3DPlayer (java.lang.ClassNotFoundException: gg.essential.gui.common.UI3DPlayer)
+[17:41:25] [main/WARN]: @Mixin target gg.essential.gui.common.UI3DPlayer was not found vulkanmod.mixins.json:compatibility.essential.EssentialUI3DPlayerMixin from mod vulkanmod
+[17:41:25] [main/WARN]: Error loading class: io/github/manasmods/tensura/handler/client/OverlayHandler (java.lang.ClassNotFoundException: io.github.manasmods.tensura.handler.client.OverlayHandler)
+[17:41:25] [main/WARN]: @Mixin target io.github.manasmods.tensura.handler.client.OverlayHandler was not found vulkanmod.mixins.json:compatibility.tensura.TensuraOverlayHandlerMixin from mod vulkanmod
+[17:41:25] [main/WARN]: Error loading class: io/github/manasmods/tensura/client/screen/widgets/SimpleButton (java.lang.ClassNotFoundException: io.github.manasmods.tensura.client.screen.widgets.SimpleButton)
+[17:41:25] [main/WARN]: @Mixin target io.github.manasmods.tensura.client.screen.widgets.SimpleButton was not found vulkanmod.mixins.json:compatibility.tensura.TensuraSimpleButtonMixin from mod vulkanmod
+[17:41:25] [main/WARN]: Error loading class: net/raphimc/immediatelyfast/feature/core/BatchableBufferSource (java.lang.ClassNotFoundException: net.raphimc.immediatelyfast.feature.core.BatchableBufferSource)
+[17:41:25] [main/WARN]: Error loading class: net/irisshaders/batchedentityrendering/impl/FullyBufferedMultiBufferSource (java.lang.ClassNotFoundException: net.irisshaders.batchedentityrendering.impl.FullyBufferedMultiBufferSource)
+[17:41:25] [main/WARN]: Error loading class: net/irisshaders/iris/layer/InnerWrappedRenderType (java.lang.ClassNotFoundException: net.irisshaders.iris.layer.InnerWrappedRenderType)
+[17:41:25] [main/WARN]: Error loading class: net/irisshaders/iris/layer/OuterWrappedRenderType (java.lang.ClassNotFoundException: net.irisshaders.iris.layer.OuterWrappedRenderType)
+[17:41:25] [main/WARN]: Error loading class: dev/tr7zw/skinlayers/render/CustomizableModelPart (java.lang.ClassNotFoundException: dev.tr7zw.skinlayers.render.CustomizableModelPart)
+[17:41:25] [main/WARN]: Error loading class: riftyboi/cbcmodernwarfare/cannon_control/contraption/MountedMunitionsLauncherContraption (java.lang.ClassNotFoundException: riftyboi.cbcmodernwarfare.cannon_control.contraption.MountedMunitionsLauncherContraption)
+[17:41:25] [main/WARN]: Error loading class: riftyboi/cbcmodernwarfare/munitions/munitions_contraption_launcher/guidance/infrared_homing/InfraredSeekerGuidanceBlockEntity (java.lang.ClassNotFoundException: riftyboi.cbcmodernwarfare.munitions.munitions_contraption_launcher.guidance.infrared_homing.InfraredSeekerGuidanceBlockEntity)
+[17:41:26] [main/WARN]: Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$ScheduledForRemoval)
+[17:41:26] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[20дек.2026 17:41:27.593] [Datafixer Bootstrap/INFO] [com.mojang.datafixers.DataFixerBuilder/]: 229 Datafixer optimizations took 359 milliseconds
+[20дек.2026 17:41:31.747] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/Alexey/AppData/Roaming/.minecraft/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23241!/assets/.mcassetsroot' uses unexpected schema
+[20дек.2026 17:41:31.747] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/Alexey/AppData/Roaming/.minecraft/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23241!/data/.mcassetsroot' uses unexpected schema
+[20дек.2026 17:41:31.773] [Render thread/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[20дек.2026 17:41:31.811] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Setting user: Myhamorich228
+[20дек.2026 17:41:31.959] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Backend library: LWJGL version 3.3.3+5
+[20дек.2026 17:41:32.014] [Render thread/INFO] [VulkanMod/]: Selecting Platform: WIN32
+[20дек.2026 17:41:32.015] [Render thread/INFO] [VulkanMod/]: GLFW: 3.4.0 Win32 WGL Null EGL OSMesa VisualC DLL
+[20дек.2026 17:41:32.019] [Render thread/INFO] [VulkanMod/]: VulkanMod: Intercepted OpenGL early window. Performing Vulkan handoff...
+[20дек.2026 17:41:32.032] [Render thread/INFO] [VulkanMod/]: VulkanMod: Vulkan handoff complete. Fresh contextless window created.
+[20дек.2026 17:41:32.073] [Render thread/INFO] [VulkanMod-GlEmulation/]: Installed emulated GL capabilities: 2376 functions registered, version=3.2.0 VulkanMod Compatibility, GL20=true, GL30=true, GL33=false
+[20дек.2026 17:41:32.076] [Render thread/INFO] [VulkanMod/]: VulkanMod: WindowMixin initialization finished.
+[20дек.2026 17:41:32.136] [Render thread/INFO] [VulkanMod/]: VulkanMod: RenderSystemMixin.initRenderer called.
+[20дек.2026 17:41:32.138] [Render thread/INFO] [VulkanMod/]: VulkanMod: initVulkan starting...
+[20дек.2026 17:41:32.198] [Render thread/INFO] [VulkanMod/]: VulkanMod: calling vkCreateInstance...
+[20дек.2026 17:41:32.257] [Render thread/INFO] [VulkanMod/]: VulkanMod: vkCreateInstance succeeded; building instance capabilities...
+[20дек.2026 17:41:32.260] [VulkanMod-InstanceInit/INFO] [VulkanMod/]: VulkanMod: instance init stack = 4096 KB.
+[20дек.2026 17:41:32.265] [Render thread/INFO] [VulkanMod/]: VulkanMod: Instance created.
+[20дек.2026 17:41:32.265] [Render thread/INFO] [VulkanMod/]: VulkanMod: Surface created.
+[20дек.2026 17:41:32.276] [Render thread/INFO] [VulkanMod/]: VulkanMod: NVIDIA GeForce RTX 4060 Ti exposes 278 device extensions.
+[20дек.2026 17:41:32.291] [Render thread/INFO] [VulkanMod/]: Selected Vulkan device: NVIDIA GeForce RTX 4060 Ti (Nvidia) driver 610.88.0.0 Vulkan 1.4.341 indirectDrawSupported=true fastIndirectDraw=true
+[20дек.2026 17:41:32.377] [Render thread/INFO] [VulkanMod/]: VulkanMod: DeviceManager initialized.
+[20дек.2026 17:41:32.406] [Render thread/INFO] [VulkanMod/]: VulkanMod: VMA created.
+[20дек.2026 17:41:32.440] [Render thread/INFO] [VulkanMod/]: VulkanMod: SwapChain created.
+[20дек.2026 17:41:32.720] [Render thread/INFO] [VulkanMod/]: VulkanMod: Renderer initialized.
+[20дек.2026 17:41:32.822] [modloading-worker-0/INFO] [Create Deco/]: Registering items for Create Deco
+[20дек.2026 17:41:32.855] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.268, for MC 1.21.1
+[20дек.2026 17:41:32.869] [modloading-worker-0/INFO] [Veil/]: Veil is initializing.
+[20дек.2026 17:41:32.990] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Registering common data for channel xaerolib:main!
+[20дек.2026 17:41:33.061] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Registering client data for channel xaerolib:main!
+[20дек.2026 17:41:33.079] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading primary common config for channel xaerolib:main!
+[20дек.2026 17:41:33.092] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading server config profiles for channel xaerolib:main!
+[20дек.2026 17:41:33.103] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading primary client config for channel xaerolib:main!
+[20дек.2026 17:41:33.113] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading client config profiles for channel xaerolib:main!
+[20дек.2026 17:41:33.122] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Registering common data for channel xaeroworldmap:main!
+[20дек.2026 17:41:33.150] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Registering client data for channel xaeroworldmap:main!
+[20дек.2026 17:41:33.169] [modloading-worker-0/INFO] [LowDragLib2/]: LowDragLib2 is initializing on platform: NeoForge
+[20дек.2026 17:41:33.200] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading primary common config for channel xaeroworldmap:main!
+[20дек.2026 17:41:33.209] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading server config profiles for channel xaeroworldmap:main!
+[20дек.2026 17:41:33.214] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading primary client config for channel xaeroworldmap:main!
+[20дек.2026 17:41:33.224] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading client config profiles for channel xaeroworldmap:main!
+[20дек.2026 17:41:33.302] [modloading-worker-0/INFO] [Entity Texture Features/]: Loading Entity Texture Features, one of the mods ever made!
+[20дек.2026 17:41:33.456] [modloading-worker-0/INFO] [stockmarket/]: [stockmarket] NeoForge entrypoint initialising
+[20дек.2026 17:41:33.456] [modloading-worker-0/INFO] [stockmarket/]: [stockmarket] Common init running
+[20дек.2026 17:41:33.506] [modloading-worker-0/INFO] [stockmarket/]: [NumismaticsCompat] Create: Numismatics present = false
+[20дек.2026 17:41:33.521] [modloading-worker-0/INFO] [Ragdollified Reactions/]: Ragdollified Reactions loaded
+[20дек.2026 17:41:33.522] [modloading-worker-0/INFO] [com.simibubi.create.Create/]: Create 6.0.10 initializing! Commit hash: ac0c444d9828da3453ae8cc65338e8de063286fb
+[20дек.2026 17:41:33.577] [modloading-worker-0/INFO] [xaero.hud.minimap.MinimapLogs/]: Xaero's Minimap: World Map found!
+[20дек.2026 17:41:33.577] [modloading-worker-0/INFO] [xaero.hud.minimap.MinimapLogs/]: No Optifine!
+[20дек.2026 17:41:33.577] [modloading-worker-0/INFO] [xaero.hud.minimap.MinimapLogs/]: Xaero's Minimap: No Vivecraft!
+[20дек.2026 17:41:33.604] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Registering common data for channel xaerominimap:main!
+[20дек.2026 17:41:33.615] [modloading-worker-0/INFO] [createskyvillage.CreateSkyVillageMod/]: Initialized create_sky_village on NeoForge 0.0.38.
+[20дек.2026 17:41:33.624] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Registering client data for channel xaerominimap:main!
+[20дек.2026 17:41:33.636] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading primary common config for channel xaerominimap:main!
+[20дек.2026 17:41:33.648] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading server config profiles for channel xaerominimap:main!
+[20дек.2026 17:41:33.655] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading primary client config for channel xaerominimap:main!
+[20дек.2026 17:41:33.666] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading client config profiles for channel xaerominimap:main!
+[20дек.2026 17:41:33.728] [modloading-worker-0/INFO] [io.github.ildimas.createdelivery.CreateDeliveryRequired/]: Create Aeronautics: Delivery Required LDLib2 integration loaded
+[20дек.2026 17:41:33.729] [modloading-worker-0/INFO] [io.github.ildimas.createdelivery.CreateDeliveryRequired/]: LDLib2 integration initialized for createdeliveryrequired
+[20дек.2026 17:41:33.737] [modloading-worker-0/INFO] [me.treyruffy.betterf3.BetterF3NeoForge/]: [BetterF3] Starting...
+[20дек.2026 17:41:33.737] [modloading-worker-0/INFO] [me.treyruffy.betterf3.BetterF3NeoForge/]: [BetterF3] Loading...
+[20дек.2026 17:41:33.749] [modloading-worker-0/INFO] [me.treyruffy.betterf3.BetterF3NeoForge/]: [BetterF3] All done!
+[20дек.2026 17:41:33.899] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager...
+[20дек.2026 17:41:33.901] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager took 1.529 milliseconds
+[20дек.2026 17:41:33.919] [modloading-worker-0/INFO] [KubeJS/]: Loading vanilla registries...
+[20дек.2026 17:41:33.927] [modloading-worker-0/INFO] [KubeJS/]: Looking for KubeJS plugins...
+[20дек.2026 17:41:33.929] [modloading-worker-0/INFO] [KubeJS/]: Found plugin source kubejs
+[20дек.2026 17:41:33.934] [modloading-worker-0/WARN] [KubeJS/]: Plugin dev.latvian.mods.kubejs.integration.architectury.ArchitecturyIntegration does not have required mod 'architectury' loaded, skipping
+[20дек.2026 17:41:33.934] [modloading-worker-0/INFO] [KubeJS/]: Found plugin source createdieselgenerators
+[20дек.2026 17:41:33.941] [modloading-worker-0/INFO] [KubeJS/]: Found plugin source ldlib2
+[20дек.2026 17:41:33.941] [modloading-worker-0/INFO] [KubeJS/]: Found plugin source ponderjs
+[20дек.2026 17:41:33.942] [modloading-worker-0/INFO] [KubeJS/]: Found plugin source createpropulsion
+[20дек.2026 17:41:33.943] [modloading-worker-0/INFO] [KubeJS/]: Done in 14.97 ms
+[20дек.2026 17:41:34.444] [modloading-worker-0/INFO] [KubeJS Startup/]: startup_scripts:main.js#2: Hello, World! (Loaded startup example script)
+[20дек.2026 17:41:34.445] [modloading-worker-0/INFO] [KubeJS Startup/]: Loaded script startup_scripts:main.js in 0.018 s
+[20дек.2026 17:41:34.446] [modloading-worker-0/INFO] [KubeJS Startup/]: Loaded 1/1 KubeJS startup scripts in 0.499 s with 0 errors and 0 warnings
+[20дек.2026 17:41:34.536] [modloading-worker-0/INFO] [KubeJS Client/]: Loaded script client_scripts:cdr_contractor_ponder.js in 0.011 s
+[20дек.2026 17:41:34.539] [modloading-worker-0/INFO] [KubeJS Client/]: Loaded script client_scripts:cdr_market_ponder.js in 0.003 s
+[20дек.2026 17:41:34.544] [modloading-worker-0/INFO] [KubeJS Client/]: Loaded script client_scripts:cdr_p2p_ponder.js in 0.005 s
+[20дек.2026 17:41:34.544] [modloading-worker-0/INFO] [KubeJS Client/]: client_scripts:main.js#2: Hello, World! (Loaded client example script)
+[20дек.2026 17:41:34.544] [modloading-worker-0/INFO] [KubeJS Client/]: Loaded script client_scripts:main.js in 0.0 s
+[20дек.2026 17:41:34.545] [modloading-worker-0/INFO] [KubeJS Client/]: Loaded 4/4 KubeJS client scripts in 0.098 s with 0 errors and 0 warnings
+[20дек.2026 17:41:34.548] [modloading-worker-0/INFO] [KubeJS Startup/]: Validated 0 files in kubejs/assets/ in 1ms
+[20дек.2026 17:41:34.549] [modloading-worker-0/INFO] [KubeJS Startup/]: Validated 0 files in kubejs/data/ in 0ms

@@ -1,0 +1,534 @@
+[Loading] INITIALIZING
+[JavaFX] java.home=C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64, javafx.version=25.0.5.1, javafx.verbose=true
+[JavaFX] javafx source: module javafx.graphics
+[JavaFX] natives dir C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx, libraries: 59, modifiedUtc=2026-12-14T10:34:37.104Z
+[JavaFX] core libraries: glass=292936 javafx_font=79944 jfxwebkit=100750408, jfxwebkit modifiedUtc=2026-12-14T10:34:37.071Z
+[JavaFX] renderers: prism_common=21576 prism_d3d=190536 prism_sw=69192
+[JavaFX] vc runtimes in bin: msvcp140=575568 msvcp140_1=35920 msvcp140_2=267888 vcruntime140=120400 vcruntime140_1=49776
+flush now
+Starting TLauncher 2.9390 PRERELEASE
+TLauncher created: Mon Dec 14 18:20:06 MSK 2026
+For more information, visit https://tlauncher.org/
+Startup time: 2026 Dec 20 16:33:57
+Running folder C:\Users\Alexey\AppData\Roaming\.tlauncher\starter
+---
+[Loading] LOADING_CONFIGURATION
+Machine info: -------------------------------------------------------
+Windows 11 10.0, Java 25.0.5.1, jvm bit x64, 32604 MB RAM
+java path=C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javaw.exe
+12th Gen Intel(R) Core(TM) i5-12400F
+ NVIDIA GeForce RTX 4060 Ti, NVIDIA GeForce RTX 4060 Ti, 32411 MB
+-------------------------------------------------------
+Selected locale: ru, country: KZ
+[Loading] LOADING_CONSOLE
+check internet connection https://mps.tl.vg/api/check.bin timeout 1500 ms
+check internet connection https://ruzone.securelogger.top/check.bin timeout 1500 ms
+check internet connection https://res.tlauncher.ru/check.bin timeout 1500 ms
+check internet connection https://res.tl.vg/check.bin timeout 1500 ms
+check internet connection https://mps.tlauncher.ru/api/check.bin timeout 1500 ms
+check internet connection https://rescl.tl.vg/check.bin timeout 1500 ms
+check internet connection https://piston-meta.mojang.com/v1/packages/d7aae43ea69d80cc3441bee4179abd791f6534cd/1.9.json timeout 1500 ms
+check internet connection https://mps.fastrepo.org/api/check.bin timeout 1500 ms
+check internet connection https://securelogger.net/check.bin timeout 1500 ms
+check internet connection https://securelogger.top/check.bin timeout 1500 ms
+[Downloader2] Loaded configuration: good
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-core-console-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-core-console-l1-2-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-core-datetime-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-core-debug-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-core-errorhandling-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-core-file-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-core-file-l1-2-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-core-file-l2-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-core-handle-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-core-heap-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-core-interlocked-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-core-libraryloader-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-core-localization-l1-2-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-core-memory-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-core-namedpipe-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-core-processenvironment-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-core-processthreads-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-core-processthreads-l1-1-1.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-core-profile-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-core-rtlsupport-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-core-string-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-core-synch-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-core-synch-l1-2-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-core-sysinfo-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-core-timezone-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-core-util-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-crt-conio-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-crt-convert-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-crt-environment-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-crt-filesystem-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-crt-heap-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-crt-locale-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-crt-math-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-crt-multibyte-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-crt-private-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-crt-process-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-crt-runtime-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-crt-stdio-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-crt-string-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-crt-time-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\api-ms-win-crt-utility-l1-1-0.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\ucrtbase.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\vcruntime140.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\vcruntime140_1.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\msvcp140.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\msvcp140_1.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\msvcp140_2.dll from relative path
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\prism_d3d.dll from relative path
+[stderr]  JavaFX: using com.sun.javafx.tk.quantum.QuantumToolkit
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\glass.dll from relative path
+[Browser] Loading resources...
+[Browser] Cleaning up after loading:
+Starting garbage collector: 46 / 91 MB
+Garbage collector completed: 28 / 91 MB
+passed res.tlauncher.ru within 528 ms
+passed res.tl.vg within 538 ms
+passed mps.tl.vg within 550 ms
+passed securelogger.net within 552 ms
+passed rescl.tl.vg within 552 ms
+passed ruzone.securelogger.top within 585 ms
+passed mps.fastrepo.org within 599 ms
+passed securelogger.top within 608 ms
+passed mps.tlauncher.ru within 632 ms
+passed piston-meta.mojang.com within 665 ms
+do head request -> https://repo.tl.vg/update/downloads/configs_v1/pages/index_ru.html RequestMetadata(lastModified=Mon, 14 Dec 2026 21:00:02 GMT, eTag=null, sha1=75fcbfcf436ecf157eebc6955111e89b119288f4, lastAccessAt=1797684975234) local file C:\Users\Alexey\AppData\Roaming\.tlauncher\cache\https_repo.tl.vg\update\downloads\configs_v1\pages\index_ru.html
+do get request https://repo.tl.vg/update/downloads/configs_v1/pages/index_ru.html, saved to C:\Users\Alexey\AppData\Roaming\.tlauncher\cache\https_repo.tl.vg\update\downloads\configs_v1\pages\index_ru.html
+[Browser] Running in JavaFX Thread
+[Browser] Preparing JavaFX...
+[Loading] LOADING_MANAGERS
+[LocalVersionList] Base directory: C:\Users\Alexey\AppData\Roaming\.minecraft
+[ProfileManager] Refreshing profiles from: C:\Users\Alexey\AppData\Roaming\.minecraft\TlauncherProfiles.json
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\javafx_font.dll from relative path
+[AdvertisingStatusObserver]  started to get ad information
+[AdvertisingStatusObserver]  finished to get add information
+profiles is saved successfully
+[Loading] LOADING_WINDOW
+[Browser] Initializing...
+[Swing] Favicons loaded: 256px, 128px, 96px, 64px, 48px, 32px, 24px, 16px
+[stderr]  Loaded C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\jre_default\jre-25.0.5.1.4-windows-x64\bin\javafx\jfxwebkit.dll from relative path
+do head request -> https://repo.tl.vg/update/downloads/libraries/org/tlauncher/authlib/libraries-1.7.json RequestMetadata(lastModified=Fri, 18 Dec 2026 15:21:51 GMT, eTag=W/6b254f8f-6163f, sha1=7bc6bb89b63129a14c3a56fe848bd26bb479aee2, lastAccessAt=1797684975368) local file C:\Users\Alexey\AppData\Roaming\.tlauncher\cache\https_repo.tl.vg\update\downloads\libraries\org\tlauncher\authlib\libraries-1.7.json
+[JFXStartPageLoader]  start load page: file:///C:/Users/Alexey/AppData/Roaming/.tlauncher/cache/https_repo.tl.vg/update/downloads/configs_v1/pages/index_ru.html
+do head request -> https://repo.tl.vg/update/downloads/configs/inner_servers-1.3.json RequestMetadata(lastModified=Fri, 18 Dec 2026 19:44:01 GMT, eTag=W/6b258d01-1886, sha1=1ed3f7e8114232a33aab1fe680c8ad5e784fbf90, lastAccessAt=1797684975524) local file C:\Users\Alexey\AppData\Roaming\.tlauncher\cache\https_repo.tl.vg\update\downloads\configs\inner_servers-1.3.json
+do get request https://repo.tl.vg/update/downloads/configs/inner_servers-1.3.json, saved to C:\Users\Alexey\AppData\Roaming\.tlauncher\cache\https_repo.tl.vg\update\downloads\configs\inner_servers-1.3.json
+[JFXStartPageLoader]  succeeded load page: file:///C:/Users/Alexey/AppData/Roaming/.tlauncher/cache/https_repo.tl.vg/update/downloads/configs_v1/pages/index_ru.html during 0
+[Browser@1713069943] Loaded successfully: "file:///C:/Users/Alexey/AppData/Roaming/.tlauncher/cache/https_repo.tl.vg/update/downloads/configs_v1/pages/index_ru.html"
+[Browser] add listens into server_choose
+[Browser] finished listens into server_choose
+[Loading] PREPARING_MAINPANE
+[Downloader2] Loaded configuration: good
+[BrowserSimplePanel]	 constructor
+[Loading] POSTINIT_GUI
+[Frame] Packing main frame...
+[Frame] Resizing main pane...
+Visibility set.
+[Loading] REFRESHING_INFO
+[VersionManager] Refreshing versions remotely...
+Started! (4539 ms.)
+[Loading] SUCCESS
+[TLauncher] starter can be closed
+[TLauncher] show tlauncher!!!
+remove appender: console
+Searching for IPC: \\?\pipe\discord-ipc-0
+discrord setting status problem: java.io.FileNotFoundException: pipe\discord-ipc-0 (Системе не удается найти указанный путь)
+do head request -> https://repo.tl.vg/update/downloads/versions/new5/additional_assets-1.1.json RequestMetadata(lastModified=Mon, 22 Dec 2025 19:39:29 GMT, eTag=W/69499e71-2fb63, sha1=ce6a8f0ee2eda2df06f02778dc16fddb71bb30e3, lastAccessAt=1797684978809) local file C:\Users\Alexey\AppData\Roaming\.tlauncher\cache\https_repo.tl.vg\update\downloads\versions\new5\additional_assets-1.1.json
+do head request -> https://repo.tl.vg/update/downloads/versions/new5/version_manifest.json RequestMetadata(lastModified=Wed, 16 Dec 2026 12:42:14 GMT, eTag=W/6b228726-c913, sha1=726b923576ad3403b69a60e406bd1ffb0d91981b, lastAccessAt=1797684978985) local file C:\Users\Alexey\AppData\Roaming\.tlauncher\cache\https_repo.tl.vg\update\downloads\versions\new5\version_manifest.json
+do head request -> https://repo.tl.vg/update/downloads/versions/new5/skin/versions/version_manifest.json RequestMetadata(lastModified=Wed, 20 May 2026 10:24:19 GMT, eTag=W/6a0d8bd3-326c, sha1=12caa9c02a4cdb7b9fba9b916a8c13157330be7e, lastAccessAt=1797684978990) local file C:\Users\Alexey\AppData\Roaming\.tlauncher\cache\https_repo.tl.vg\update\downloads\versions\new5\skin\versions\version_manifest.json
+[SkinVersionList] Got in 122 ms
+[ExtraVersionList] Got in 134 ms
+[Double running] clear time label
+Success deleted  C:\Users\Alexey\AppData\Roaming\.tlauncher\doubleRunningProtection.txt
+do head request -> https://launchermeta.mojang.com/mc/game/version_manifest.json RequestMetadata(lastModified=Thu, 17 Dec 2026 15:59:36 GMT, eTag=0x8DF5C56BFD50C4B, sha1=32974583fa7901d42a0fff44d7c5cd18414b69f4, lastAccessAt=1797684979111) local file C:\Users\Alexey\AppData\Roaming\.tlauncher\cache\https_launchermeta.mojang.com\mc\game\version_manifest.json
+[OfficialVersionList] Got in 255 ms
+[VersionManager] Versions has been refreshed (328 ms)
+run server on  37842
+do head request -> https://repo.tl.vg/update/lch/servers/hot_servers-1.0.json RequestMetadata(lastModified=Mon, 14 Dec 2026 21:00:02 GMT, eTag=W/6b2058d2-c49e, sha1=f248199c7fecff2a968ea94255152561ff1b876b, lastAccessAt=1797684979248) local file C:\Users\Alexey\AppData\Roaming\.tlauncher\cache\https_repo.tl.vg\update\lch\servers\hot_servers-1.0.json
+do get request https://repo.tl.vg/update/lch/servers/hot_servers-1.0.json, saved to C:\Users\Alexey\AppData\Roaming\.tlauncher\cache\https_repo.tl.vg\update\lch\servers\hot_servers-1.0.json
+do head request -> https://repo.tl.vg/update/lch/additional_hot_servers-1.0.json RequestMetadata(lastModified=Mon, 14 Dec 2026 21:00:02 GMT, eTag=W/6b2058d2-34b2, sha1=6948b573d86e0578405504909edf97950d9ccb12, lastAccessAt=1797684979244) local file C:\Users\Alexey\AppData\Roaming\.tlauncher\cache\https_repo.tl.vg\update\lch\additional_hot_servers-1.0.json
+do get request https://repo.tl.vg/update/lch/additional_hot_servers-1.0.json, saved to C:\Users\Alexey\AppData\Roaming\.tlauncher\cache\https_repo.tl.vg\update\lch\additional_hot_servers-1.0.json
+[OS] Trying to open folder: C:\Users\Alexey\AppData\Roaming\.minecraft\
+[OS] Trying to open folder: C:\Users\Alexey\AppData\Roaming\.minecraft\
+[LoginForm] run process:
+AccountComboBox.validte pre game launch username Account{skinType=TLAUNCHER, displayName=Myhamorich228, userid=Myhamorich228, uuid=2624a2e5c88348a89bb740f14ada94e2, username=Myhamorich228} FREE
+saved account Account{skinType=TLAUNCHER, displayName=Myhamorich228, userid=Myhamorich228, uuid=2624a2e5c88348a89bb740f14ada94e2, username=Myhamorich228}
+profiles is saved successfully
+[LoginForm] Login was OK. Trying to launch now.
+[Launcher] Running under TLauncher 2.939
+[Launcher] Collecting info...
+before clearLibrary 
+written:  []
+after clearLibrary 
+[Launcher] Force update: false
+[Launcher] Selected version: north
+[Launcher] Selected account: Account{skinType=TLAUNCHER, displayName=Myhamorich228, userid=Myhamorich228, uuid=2624a2e5c88348a89bb740f14ada94e2, username=Myhamorich228}
+[Launcher] Version sync info: VersionSyncInfo{id='north',
+local=CompleteVersion{id='north', time=Thu Nov 26 02:32:39 GMT+05:00 2026, release=Thu Aug 08 12:24:45 GMT+05:00 2024, type=modified, class=cpw.mods.bootstraplauncher.BootstrapLauncher, minimumVersion=21, assets='17', source=LOCAL_VERSION_REPO, list=net.minecraft.launcher.updater.LocalVersionList@3630279e, libraries=[Library{name='net.neoforged.fancymodloader:earlydisplay:4.0.45', rules=null, natives=null, extract=null, packed='null'}, Library{name='net.neoforged.fancymodloader:loader:4.0.45', rules=null, natives=null, extract=null, packed='null'}, Library{name='net.neoforged.accesstransformers:at-modlauncher:10.0.1', rules=null, natives=null, extract=null, packed='null'}, Library{name='net.neoforged:accesstransformers:10.0.1', rules=null, natives=null, extract=null, packed='null'}, Library{name='net.neoforged:bus:8.0.5', rules=null, natives=null, extract=null, packed='null'}, Library{name='net.neoforged:coremods:7.0.3', rules=null, natives=null, extract=null, packed='null'}, Library{name='cpw.mods:modlauncher:11.0.5', rules=null, natives=null, extract=null, packed='null'}, Library{name='net.neoforged:mergetool:2.0.0:api', rules=null, natives=null, extract=null, packed='null'}, Library{name='com.electronwill.night-config:toml:3.8.3', rules=null, natives=null, extract=null, packed='null'}, Library{name='com.electronwill.night-config:core:3.8.3', rules=null, natives=null, extract=null, packed='null'}, Library{name='net.neoforged:JarJarSelector:0.4.1', rules=null, natives=null, extract=null, packed='null'}, Library{name='net.neoforged:JarJarMetadata:0.4.1', rules=null, natives=null, extract=null, packed='null'}, Library{name='org.apache.maven:maven-artifact:3.8.5', rules=null, natives=null, extract=null, packed='null'}, Library{name='net.jodah:typetools:0.6.3', rules=null, natives=null, extract=null, packed='null'}, Library{name='net.minecrell:terminalconsoleappender:1.3.0', rules=null, natives=null, extract=null, packed='null'}, Library{name='net.fabricmc:sponge-mixin:0.16.4+mixin.0.8.7', rules=null, natives=null, extract=null, packed='null'}, Library{name='org.openjdk.nashorn:nashorn-core:15.4', rules=null, natives=null, extract=null, packed='null'}, Library{name='org.apache.commons:commons-lang3:3.14.0', rules=null, natives=null, extract=null, packed='null'}, Library{name='cpw.mods:bootstraplauncher:2.0.2', rules=null, natives=null, extract=null, packed='null'}, Library{name='cpw.mods:securejarhandler:3.0.8', rules=null, natives=null, extract=null, packed='null'}, Library{name='org.ow2.asm:asm-commons:9.10.1', rules=null, natives=null, extract=null, packed='null'}, Library{name='org.ow2.asm:asm-util:9.10.1', rules=null, natives=null, extract=null, packed='null'}, Library{name='org.ow2.asm:asm-analysis:9.10.1', rules=null, natives=null, extract=null, packed='null'}, Library{name='org.ow2.asm:asm-tree:9.10.1', rules=null, natives=null, extract=null, packed='null'}, Library{name='org.ow2.asm:asm:9.10.1', rules=null, natives=null, extract=null, packed='null'}, Library{name='net.neoforged:JarJarFileSystems:0.4.1', rules=null, natives=null, extract=null, packed='null'}, Library{name='net.sf.jopt-simple:jopt-simple:5.0.4', rules=null, natives=null, extract=null, packed='null'}, Library{name='commons-io:commons-io:2.15.1', rules=null, natives=null, extract=null, packed='null'}, Library{name='com.mojang:logging:1.2.7', rules=null, natives=null, extract=null, packed='null'}, Library{name='org.apache.logging.log4j:log4j-slf4j2-impl:2.22.1', rules=null, natives=null, extract=null, packed='null'}, Library{name='org.apache.logging.log4j:log4j-core:2.22.1', rules=null, natives=null, extract=null, packed='null'}, Library{name='org.apache.logging.log4j:log4j-api:2.22.1', rules=null, natives=null, extract=null, packed='null'}, Library{name='com.google.guava:guava:32.1.2-jre', rules=null, natives=null, extract=null, packed='null'}, Library{name='com.google.code.gson:gson:2.10.1', rules=null, natives=null, extract=null, packed='null'}, Library{name='org.slf4j:slf4j-api:2.0.9', rules=null, natives=null, extract=null, packed='null'}, Library{name='org.antlr:antlr4-runtime:4.13.1', rules=null, natives=null, extract=null, packed='null'}, Library{name='net.minecraftforge:srgutils:0.4.15', rules=null, natives=null, extract=null, packed='null'}, Library{name='org.codehaus.plexus:plexus-utils:3.3.0', rules=null, natives=null, extract=null, packed='null'}, Library{name='org.jline:jline-reader:3.20.0', rules=null, natives=null, extract=null, packed='null'}, Library{name='com.machinezoo.noexception:noexception:1.7.1', rules=null, natives=null, extract=null, packed='null'}, Library{name='com.google.guava:failureaccess:1.0.1', rules=null, natives=null, extract=null, packed='null'}, Library{name='com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava', rules=null, natives=null, extract=null, packed='null'}, Library{name='com.google.code.findbugs:jsr305:3.0.2', rules=null, natives=null, extract=null, packed='null'}, Library{name='org.checkerframework:checker-qual:3.33.0', rules=null, natives=null, extract=null, packed='null'}, Library{name='com.google.errorprone:error_prone_annotations:2.18.0', rules=null, natives=null, extract=null, packed='null'}, Library{name='com.google.j2objc:j2objc-annotations:2.8', rules=null, natives=null, extract=null, packed='null'}, Library{name='org.jline:jline-terminal:3.20.0', rules=null, natives=null, extract=null, packed='null'}, Library{name='ca.weblite:java-objc-bridge:1.1', rules=[Rule{action=ALLOW, os=OSRestriction{name=OSX, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='com.github.oshi:oshi-core:6.4.10', rules=null, natives=null, extract=null, packed='null'}, Library{name='com.ibm.icu:icu4j:73.2', rules=null, natives=null, extract=null, packed='null'}, Library{name='com.mojang:authlib:6.0.54', rules=null, natives=null, extract=null, packed='null'}, Library{name='com.mojang:blocklist:1.0.10', rules=null, natives=null, extract=null, packed='null'}, Library{name='com.mojang:brigadier:1.3.10', rules=null, natives=null, extract=null, packed='null'}, Library{name='com.mojang:datafixerupper:8.0.16', rules=null, natives=null, extract=null, packed='null'}, Library{name='com.mojang:patchy:2.2.10', rules=null, natives=null, extract=null, packed='null'}, Library{name='com.mojang:text2speech:1.17.9', rules=null, natives=null, extract=null, packed='null'}, Library{name='commons-codec:commons-codec:1.16.0', rules=null, natives=null, extract=null, packed='null'}, Library{name='commons-logging:commons-logging:1.2', rules=null, natives=null, extract=null, packed='null'}, Library{name='io.netty:netty-buffer:4.1.97.Final', rules=null, natives=null, extract=null, packed='null'}, Library{name='io.netty:netty-codec:4.1.97.Final', rules=null, natives=null, extract=null, packed='null'}, Library{name='io.netty:netty-common:4.1.97.Final', rules=null, natives=null, extract=null, packed='null'}, Library{name='io.netty:netty-handler:4.1.97.Final', rules=null, natives=null, extract=null, packed='null'}, Library{name='io.netty:netty-resolver:4.1.97.Final', rules=null, natives=null, extract=null, packed='null'}, Library{name='io.netty:netty-transport-classes-epoll:4.1.97.Final', rules=null, natives=null, extract=null, packed='null'}, Library{name='io.netty:netty-transport-native-epoll:4.1.97.Final:linux-aarch_64', rules=[Rule{action=ALLOW, os=OSRestriction{name=LINUX, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='io.netty:netty-transport-native-epoll:4.1.97.Final:linux-x86_64', rules=[Rule{action=ALLOW, os=OSRestriction{name=LINUX, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='io.netty:netty-transport-native-unix-common:4.1.97.Final', rules=null, natives=null, extract=null, packed='null'}, Library{name='io.netty:netty-transport:4.1.97.Final', rules=null, natives=null, extract=null, packed='null'}, Library{name='it.unimi.dsi:fastutil:8.5.12', rules=null, natives=null, extract=null, packed='null'}, Library{name='net.java.dev.jna:jna-platform:5.14.0', rules=null, natives=null, extract=null, packed='null'}, Library{name='net.java.dev.jna:jna:5.14.0', rules=null, natives=null, extract=null, packed='null'}, Library{name='org.apache.commons:commons-compress:1.26.0', rules=null, natives=null, extract=null, packed='null'}, Library{name='org.apache.httpcomponents:httpclient:4.5.13', rules=null, natives=null, extract=null, packed='null'}, Library{name='org.apache.httpcomponents:httpcore:4.4.16', rules=null, natives=null, extract=null, packed='null'}, Library{name='org.jcraft:jorbis:0.0.17', rules=null, natives=null, extract=null, packed='null'}, Library{name='org.joml:joml:1.10.5', rules=null, natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-freetype:3.3.3', rules=null, natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-freetype:3.3.3:natives-linux', rules=[Rule{action=ALLOW, os=OSRestriction{name=LINUX, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-arm64', rules=[Rule{action=ALLOW, os=OSRestriction{name=OSX, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-freetype:3.3.3:natives-macos-patch', rules=[Rule{action=ALLOW, os=OSRestriction{name=OSX, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-freetype:3.3.3:natives-windows', rules=[Rule{action=ALLOW, os=OSRestriction{name=WINDOWS, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-arm64', rules=[Rule{action=ALLOW, os=OSRestriction{name=WINDOWS, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-freetype:3.3.3:natives-windows-x86', rules=[Rule{action=ALLOW, os=OSRestriction{name=WINDOWS, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-glfw:3.3.3', rules=null, natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-glfw:3.3.3:natives-linux', rules=[Rule{action=ALLOW, os=OSRestriction{name=LINUX, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-glfw:3.3.3:natives-macos', rules=[Rule{action=ALLOW, os=OSRestriction{name=OSX, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-glfw:3.3.3:natives-macos-arm64', rules=[Rule{action=ALLOW, os=OSRestriction{name=OSX, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-glfw:3.3.3:natives-windows', rules=[Rule{action=ALLOW, os=OSRestriction{name=WINDOWS, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-glfw:3.3.3:natives-windows-arm64', rules=[Rule{action=ALLOW, os=OSRestriction{name=WINDOWS, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-glfw:3.3.3:natives-windows-x86', rules=[Rule{action=ALLOW, os=OSRestriction{name=WINDOWS, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-jemalloc:3.3.3', rules=null, natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-jemalloc:3.3.3:natives-linux', rules=[Rule{action=ALLOW, os=OSRestriction{name=LINUX, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-jemalloc:3.3.3:natives-macos', rules=[Rule{action=ALLOW, os=OSRestriction{name=OSX, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-jemalloc:3.3.3:natives-macos-arm64', rules=[Rule{action=ALLOW, os=OSRestriction{name=OSX, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-jemalloc:3.3.3:natives-windows', rules=[Rule{action=ALLOW, os=OSRestriction{name=WINDOWS, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-jemalloc:3.3.3:natives-windows-arm64', rules=[Rule{action=ALLOW, os=OSRestriction{name=WINDOWS, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-jemalloc:3.3.3:natives-windows-x86', rules=[Rule{action=ALLOW, os=OSRestriction{name=WINDOWS, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-openal:3.3.3', rules=null, natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-openal:3.3.3:natives-linux', rules=[Rule{action=ALLOW, os=OSRestriction{name=LINUX, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-openal:3.3.3:natives-macos', rules=[Rule{action=ALLOW, os=OSRestriction{name=OSX, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-openal:3.3.3:natives-macos-arm64', rules=[Rule{action=ALLOW, os=OSRestriction{name=OSX, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-openal:3.3.3:natives-windows', rules=[Rule{action=ALLOW, os=OSRestriction{name=WINDOWS, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-openal:3.3.3:natives-windows-arm64', rules=[Rule{action=ALLOW, os=OSRestriction{name=WINDOWS, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-openal:3.3.3:natives-windows-x86', rules=[Rule{action=ALLOW, os=OSRestriction{name=WINDOWS, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-opengl:3.3.3', rules=null, natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-opengl:3.3.3:natives-linux', rules=[Rule{action=ALLOW, os=OSRestriction{name=LINUX, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-opengl:3.3.3:natives-macos', rules=[Rule{action=ALLOW, os=OSRestriction{name=OSX, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-opengl:3.3.3:natives-macos-arm64', rules=[Rule{action=ALLOW, os=OSRestriction{name=OSX, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-opengl:3.3.3:natives-windows', rules=[Rule{action=ALLOW, os=OSRestriction{name=WINDOWS, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-opengl:3.3.3:natives-windows-arm64', rules=[Rule{action=ALLOW, os=OSRestriction{name=WINDOWS, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-opengl:3.3.3:natives-windows-x86', rules=[Rule{action=ALLOW, os=OSRestriction{name=WINDOWS, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-stb:3.3.3', rules=null, natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-stb:3.3.3:natives-linux', rules=[Rule{action=ALLOW, os=OSRestriction{name=LINUX, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-stb:3.3.3:natives-macos', rules=[Rule{action=ALLOW, os=OSRestriction{name=OSX, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-stb:3.3.3:natives-macos-arm64', rules=[Rule{action=ALLOW, os=OSRestriction{name=OSX, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-stb:3.3.3:natives-windows', rules=[Rule{action=ALLOW, os=OSRestriction{name=WINDOWS, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-stb:3.3.3:natives-windows-arm64', rules=[Rule{action=ALLOW, os=OSRestriction{name=WINDOWS, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-stb:3.3.3:natives-windows-x86', rules=[Rule{action=ALLOW, os=OSRestriction{name=WINDOWS, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-tinyfd:3.3.3', rules=null, natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-tinyfd:3.3.3:natives-linux', rules=[Rule{action=ALLOW, os=OSRestriction{name=LINUX, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-tinyfd:3.3.3:natives-macos', rules=[Rule{action=ALLOW, os=OSRestriction{name=OSX, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-tinyfd:3.3.3:natives-macos-arm64', rules=[Rule{action=ALLOW, os=OSRestriction{name=OSX, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-tinyfd:3.3.3:natives-windows', rules=[Rule{action=ALLOW, os=OSRestriction{name=WINDOWS, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-tinyfd:3.3.3:natives-windows-arm64', rules=[Rule{action=ALLOW, os=OSRestriction{name=WINDOWS, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl-tinyfd:3.3.3:natives-windows-x86', rules=[Rule{action=ALLOW, os=OSRestriction{name=WINDOWS, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl:3.3.3', rules=null, natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl:3.3.3:natives-linux', rules=[Rule{action=ALLOW, os=OSRestriction{name=LINUX, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl:3.3.3:natives-macos', rules=[Rule{action=ALLOW, os=OSRestriction{name=OSX, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl:3.3.3:natives-macos-arm64', rules=[Rule{action=ALLOW, os=OSRestriction{name=OSX, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl:3.3.3:natives-windows', rules=[Rule{action=ALLOW, os=OSRestriction{name=WINDOWS, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl:3.3.3:natives-windows-arm64', rules=[Rule{action=ALLOW, os=OSRestriction{name=WINDOWS, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lwjgl:lwjgl:3.3.3:natives-windows-x86', rules=[Rule{action=ALLOW, os=OSRestriction{name=WINDOWS, version='null'}, features=null}], natives=null, extract=null, packed='null'}, Library{name='org.lz4:lz4-java:1.8.0', rules=null, natives=null, extract=null, packed='null'}]},
+remote=null, isInstalled=true, hasRemote=false, isUpToDate=true}
+do head request -> https://rescl.tl.vg/b/jvm/java_configuration.json RequestMetadata(lastModified=Thu, 08 Jan 2026 08:29:08 GMT, eTag=52d25e534fd70a88bb655e3b1df6a67d, sha1=0f47bc501bbc5009f34bdedb5a232d2ecce640fa, lastAccessAt=1797685196319) local file C:\Users\Alexey\AppData\Roaming\.tlauncher\cache\https_rescl.tlauncher.org\b\jvm\java_configuration.json
+[Launcher] Checking conditions...
+[Launcher] SUCCESS Collect info completed!
+[Launcher] Comparing assets...
+[AssetsManager] Checking resources...
+[AssetsManager] Reading indexes from file C:\Users\Alexey\AppData\Roaming\.minecraft\assets\indexes\17.json
+[AssetsManager] checked resorces in: 75 ms.
+[Launcher] finished comparing assets: 110 ms.
+[VersionManager] Required for version north: []
+[Modpack]  check resources
+[Modpack]  check CompositeResources
+used default java runtime
+Minecraft requires java version: 21, java path: C:\Users\Alexey\AppData\Roaming\.minecraft\runtime\java-runtime-delta\windows\java-runtime-delta\bin\javaw.exe
+library will be replaced: com.mojang:authlib:6.0.54 -> org.tlauncher:authlib:6.0.54.2
+library will be replaced: com.mojang:patchy:2.2.10 -> org.tlauncher:patchy:2.2.101
+[Launcher] Unpacking natives...
+[Launcher] Constructing process...
+[Launcher] Constructing classpath...
+backup world is active: true
+[Launcher] Getting Minecraft arguments...
+[Launcher] Full command: C:\Users\Alexey\AppData\Roaming\.minecraft\runtime\java-runtime-delta\windows\java-runtime-delta\bin\javaw.exe -Dos.name=Windows 10 -Dos.version=10.0 -XX:+UnlockExperimentalVMOptions -XX:+UseG1GC -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M -Dfml.ignoreInvalidMinecraftCertificates=true -Dfml.ignorePatchDiscrepancies=true -Djava.net.preferIPv4Stack=true -XX:HeapDumpPath=MojangTricksIntelDriversForPerformance_javaw.exe_minecraft.exe.heapdump -Xss1M -XX:+UnlockDiagnosticVMOptions -XX:-UseBASE64Intrinsics -Djava.library.path=C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\natives -Djna.tmpdir=C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\natives -Dorg.lwjgl.system.SharedLibraryExtractPath=C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\natives -Dio.netty.native.workdir=C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\natives -Dminecraft.launcher.brand=minecraft-launcher -Dminecraft.launcher.version=2.3.173 -cp C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\net\neoforged\fancymodloader\earlydisplay\4.0.45\earlydisplay-4.0.45.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\net\neoforged\fancymodloader\loader\4.0.45\loader-4.0.45.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\net\neoforged\accesstransformers\at-modlauncher\10.0.1\at-modlauncher-10.0.1.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\net\neoforged\accesstransformers\10.0.1\accesstransformers-10.0.1.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\net\neoforged\bus\8.0.5\bus-8.0.5.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\net\neoforged\coremods\7.0.3\coremods-7.0.3.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\cpw\mods\modlauncher\11.0.5\modlauncher-11.0.5.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\net\neoforged\mergetool\2.0.0\mergetool-2.0.0-api.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\com\electronwill\night-config\toml\3.8.3\toml-3.8.3.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\com\electronwill\night-config\core\3.8.3\core-3.8.3.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\net\neoforged\JarJarSelector\0.4.1\JarJarSelector-0.4.1.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\net\neoforged\JarJarMetadata\0.4.1\JarJarMetadata-0.4.1.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\apache\maven\maven-artifact\3.8.5\maven-artifact-3.8.5.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\net\jodah\typetools\0.6.3\typetools-0.6.3.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\net\minecrell\terminalconsoleappender\1.3.0\terminalconsoleappender-1.3.0.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\net\fabricmc\sponge-mixin\0.16.4+mixin.0.8.7\sponge-mixin-0.16.4+mixin.0.8.7.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\openjdk\nashorn\nashorn-core\15.4\nashorn-core-15.4.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\apache\commons\commons-lang3\3.14.0\commons-lang3-3.14.0.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\cpw\mods\bootstraplauncher\2.0.2\bootstraplauncher-2.0.2.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\cpw\mods\securejarhandler\3.0.8\securejarhandler-3.0.8.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\ow2\asm\asm-commons\9.10.1\asm-commons-9.10.1.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\ow2\asm\asm-util\9.10.1\asm-util-9.10.1.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\ow2\asm\asm-analysis\9.10.1\asm-analysis-9.10.1.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\ow2\asm\asm-tree\9.10.1\asm-tree-9.10.1.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\ow2\asm\asm\9.10.1\asm-9.10.1.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\net\neoforged\JarJarFileSystems\0.4.1\JarJarFileSystems-0.4.1.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\net\sf\jopt-simple\jopt-simple\5.0.4\jopt-simple-5.0.4.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\commons-io\commons-io\2.15.1\commons-io-2.15.1.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\com\mojang\logging\1.2.7\logging-1.2.7.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\apache\logging\log4j\log4j-slf4j2-impl\2.22.1\log4j-slf4j2-impl-2.22.1.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\apache\logging\log4j\log4j-core\2.22.1\log4j-core-2.22.1.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\apache\logging\log4j\log4j-api\2.22.1\log4j-api-2.22.1.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\com\google\guava\guava\32.1.2-jre\guava-32.1.2-jre.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\slf4j\slf4j-api\2.0.9\slf4j-api-2.0.9.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\antlr\antlr4-runtime\4.13.1\antlr4-runtime-4.13.1.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\net\minecraftforge\srgutils\0.4.15\srgutils-0.4.15.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\codehaus\plexus\plexus-utils\3.3.0\plexus-utils-3.3.0.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\jline\jline-reader\3.20.0\jline-reader-3.20.0.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\com\machinezoo\noexception\noexception\1.7.1\noexception-1.7.1.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\com\google\guava\failureaccess\1.0.1\failureaccess-1.0.1.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\checkerframework\checker-qual\3.33.0\checker-qual-3.33.0.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\com\google\errorprone\error_prone_annotations\2.18.0\error_prone_annotations-2.18.0.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\com\google\j2objc\j2objc-annotations\2.8\j2objc-annotations-2.8.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\jline\jline-terminal\3.20.0\jline-terminal-3.20.0.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\com\github\oshi\oshi-core\6.4.10\oshi-core-6.4.10.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\com\ibm\icu\icu4j\73.2\icu4j-73.2.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\tlauncher\authlib\6.0.54.2\authlib-6.0.54.2.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\com\mojang\blocklist\1.0.10\blocklist-1.0.10.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\com\mojang\brigadier\1.3.10\brigadier-1.3.10.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\com\mojang\datafixerupper\8.0.16\datafixerupper-8.0.16.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\tlauncher\patchy\2.2.101\patchy-2.2.101.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\com\mojang\text2speech\1.17.9\text2speech-1.17.9.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\commons-codec\commons-codec\1.16.0\commons-codec-1.16.0.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\io\netty\netty-buffer\4.1.97.Final\netty-buffer-4.1.97.Final.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\io\netty\netty-codec\4.1.97.Final\netty-codec-4.1.97.Final.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\io\netty\netty-common\4.1.97.Final\netty-common-4.1.97.Final.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\io\netty\netty-handler\4.1.97.Final\netty-handler-4.1.97.Final.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\io\netty\netty-resolver\4.1.97.Final\netty-resolver-4.1.97.Final.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\io\netty\netty-transport-classes-epoll\4.1.97.Final\netty-transport-classes-epoll-4.1.97.Final.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\io\netty\netty-transport-native-unix-common\4.1.97.Final\netty-transport-native-unix-common-4.1.97.Final.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\io\netty\netty-transport\4.1.97.Final\netty-transport-4.1.97.Final.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\it\unimi\dsi\fastutil\8.5.12\fastutil-8.5.12.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\net\java\dev\jna\jna-platform\5.14.0\jna-platform-5.14.0.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\net\java\dev\jna\jna\5.14.0\jna-5.14.0.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\apache\commons\commons-compress\1.26.0\commons-compress-1.26.0.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\apache\httpcomponents\httpcore\4.4.16\httpcore-4.4.16.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\jcraft\jorbis\0.0.17\jorbis-0.0.17.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\joml\joml\1.10.5\joml-1.10.5.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl-freetype\3.3.3\lwjgl-freetype-3.3.3.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl-freetype\3.3.3\lwjgl-freetype-3.3.3-natives-windows.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl-freetype\3.3.3\lwjgl-freetype-3.3.3-natives-windows-arm64.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl-freetype\3.3.3\lwjgl-freetype-3.3.3-natives-windows-x86.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3-natives-windows.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3-natives-windows-arm64.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl-glfw\3.3.3\lwjgl-glfw-3.3.3-natives-windows-x86.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl-jemalloc\3.3.3\lwjgl-jemalloc-3.3.3.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl-jemalloc\3.3.3\lwjgl-jemalloc-3.3.3-natives-windows.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl-jemalloc\3.3.3\lwjgl-jemalloc-3.3.3-natives-windows-arm64.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl-jemalloc\3.3.3\lwjgl-jemalloc-3.3.3-natives-windows-x86.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl-openal\3.3.3\lwjgl-openal-3.3.3.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl-openal\3.3.3\lwjgl-openal-3.3.3-natives-windows.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl-openal\3.3.3\lwjgl-openal-3.3.3-natives-windows-arm64.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl-openal\3.3.3\lwjgl-openal-3.3.3-natives-windows-x86.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3-natives-windows.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3-natives-windows-arm64.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl-opengl\3.3.3\lwjgl-opengl-3.3.3-natives-windows-x86.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl-stb\3.3.3\lwjgl-stb-3.3.3.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl-stb\3.3.3\lwjgl-stb-3.3.3-natives-windows.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl-stb\3.3.3\lwjgl-stb-3.3.3-natives-windows-arm64.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl-stb\3.3.3\lwjgl-stb-3.3.3-natives-windows-x86.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl-tinyfd\3.3.3\lwjgl-tinyfd-3.3.3.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl-tinyfd\3.3.3\lwjgl-tinyfd-3.3.3-natives-windows.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl-tinyfd\3.3.3\lwjgl-tinyfd-3.3.3-natives-windows-arm64.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl-tinyfd\3.3.3\lwjgl-tinyfd-3.3.3-natives-windows-x86.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3-natives-windows.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3-natives-windows-arm64.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3-natives-windows-x86.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\org\lz4\lz4-java\1.8.0\lz4-java-1.8.0.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\north.jar -Djava.net.preferIPv6Addresses=system -DignoreList=client-extra,north.jar -DlibraryDirectory=C:\Users\Alexey\AppData\Roaming\.minecraft\libraries -p C:\Users\Alexey\AppData\Roaming\.minecraft\libraries/cpw/mods/bootstraplauncher/2.0.2/bootstraplauncher-2.0.2.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries/cpw/mods/securejarhandler/3.0.8/securejarhandler-3.0.8.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar;C:\Users\Alexey\AppData\Roaming\.minecraft\libraries/net/neoforged/JarJarFileSystems/0.4.1/JarJarFileSystems-0.4.1.jar --add-modules ALL-MODULE-PATH --add-opens java.base/java.util.jar=cpw.mods.securejarhandler --add-opens java.base/java.lang.invoke=cpw.mods.securejarhandler --add-exports java.base/sun.security.util=cpw.mods.securejarhandler --add-exports jdk.naming.dns/com.sun.jndi.dns=java.naming -Dminecraft.applet.TargetDirectory=C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north -DlibraryDirectory=C:\Users\Alexey\AppData\Roaming\.minecraft\libraries -Dcountry=KZ -DstarterDomainAvailabilityV1=C:\Users\Alexey\AppData\Roaming\.tlauncher\starter\domainAvailabilityV1.json -Dlog4j.configurationFile=C:\Users\Alexey\AppData\Roaming\.minecraft\assets\log_configs\client-1.12.xml -DLibLoader.modsFolder=C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods -Xmx10240M cpw.mods.bootstraplauncher.BootstrapLauncher --username Myhamorich228 --version north --gameDir C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north --assetsDir C:\Users\Alexey\AppData\Roaming\.minecraft\assets --assetIndex 17 --uuid 2624a2e5c88348a89bb740f14ada94e2 --accessToken null --clientId null --xuid null --userType mojang --versionType modified --width 925 --height 530 --fml.neoForgeVersion 21.1.268 --fml.fmlVersion 4.0.45 --fml.mcVersion 1.21.1 --fml.neoFormVersion 20240808.144430 --launchTarget forgeclient
+[Launcher] Launching Minecraft...
+I'm hiding!
+mods after C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\aeronauticscompat-1.1.3.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\aeroworks-1.5.0.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\appleskin-neoforge-mc1.21-3.0.9.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\BetterF3-11.0.3-NeoForge-1.21.1 (1).jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\CBCmoreshells-1.5.1.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\cbc_at_Neoforge_1.21.1_0.1.4c.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\cloth-config-15.0.166-neoforge.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\cmparallelpipes-neoforge-2.0.2.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\create-1.21.1-6.0.10 (5).jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\create-aeronautics-bundled-1.21.1-1.3.3.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\create-aeronautics-lift-patch-1.1.0.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\create-circuit-board-1.21.1.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\create-stockmarket-1.1.1+mc1.21.1.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\createbigcannons-5.11.7+mc.1.21.1.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\createdeco-2.1.3.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\createdeliveryrequired-1.0.2.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\createdieselgenerators-1.21.1-1.3.16.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\createliquidfuel-3.0.0-1.21.1.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\createpropulsion-2.1.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\createredstonelinkgui-1.21.1-1.9.3.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\create_aeronautics_transmission_linkage-0.2.9.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\create_connected-1.3.4-mc1.21.1.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\create_copper_and_zinc-2.0.0-neoforge-1.21.1.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\create_power_loader-2.0.5-mc1.21.1.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\create_radar-5.1.3-1.21.1.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\create_sky_village-0.0.38 NeoForge 1.21.1.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\create_tweaked_controllers-1.21.1-1.2.7.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\create_ultimate_factory-2.2.4-neoforge-1.21.1.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\dynamic-fps-3.11.4+minecraft-1.21.0-neoforge (1).jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\entity_texture_features-7.2.10-1.21-neoforge.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\escalated-1.3.2+mc.1.21.1.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\etched-5.1.0 (4) (1).jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\interiors-1.21.1-neoforge-0.6.1.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\jei-1.21.1-neoforge-19.76.1.484.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\kaleidoscopetavern-1.2.0-neoforge+mc1.21.1.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\kubejs-neoforge-2101.7.2-build.381.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\ldlib2-neoforge-1.21.1-2.2.50-all.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\mezz_config-1.21.1-neoforge-0.7.5-standalone.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\pipesnphysics-3.4.0.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\ponderjs-neoforge-1.21.1-2.4.0 (1).jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\ragdollified-neoforge-1.21.1-1.2.2.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\ragdollifiedpc-neoforge-1.21.1-0.2.3-BETA.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\ragdollifiedreactions-neoforge-1.21.1-0.1.3-BETA.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\rhino-2101.2.7-build.85.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\sable-neoforge-1.21.1-2.0.6.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\tacz-neoforge-1.21.1-1.2.0-hotfix2.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\tfmg-1.21.1-1.3.3a-community.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\voicechat-neoforge-1.21.1-2.6.22.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\VulkanMod-Reforged-0.3.5-ALPHA+1.21.1.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\xaerominimap-neoforge-1.21.1-26.6.0.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\xaeroworldmap-neoforge-1.21.1-1.47.0.jar, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods\zarith-neoforge-1.21.1-0.4.0.jar
+[Launcher] Game skin type: TLAUNCHER
+[Launcher] Starting Minecraft north...
+[Launcher] Launching in: C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north
+Starting garbage collector: 126 / 224 MB
+Garbage collector completed: 66 / 224 MB
+[Launcher] Processing post-launch actions. Assist launch: true
+===============================================================================================
+[17:41:20] [main/INFO]: ModLauncher running: args [--username, Myhamorich228, --version, north, --gameDir, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north, --assetsDir, C:\Users\Alexey\AppData\Roaming\.minecraft\assets, --assetIndex, 17, --uuid, 2624a2e5c88348a89bb740f14ada94e2, --accessToken, ❄❄❄❄❄❄❄❄, --clientId, null, --xuid, null, --userType, mojang, --versionType, modified, --width, 925, --height, 530, --fml.neoForgeVersion, 21.1.268, --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430, --launchTarget, forgeclient]
+[17:41:20] [main/INFO]: JVM identified as Microsoft OpenJDK 64-Bit Server VM 21.0.7+6-LTS
+[17:41:20] [main/INFO]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.7 by Microsoft; OS Windows 10 arch amd64 version 10.0
+[17:41:21] [main/INFO]: Loading ImmediateWindowProvider fmlearlywindow
+[17:41:21] [main/INFO]: Trying GL version 4.6
+[17:41:21] [main/INFO]: Requested GL version 4.6 got version 4.6
+[17:41:22] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/C:/Users/Alexey/AppData/Roaming/.minecraft/libraries/net/fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/sponge-mixin-0.16.4+mixin.0.8.7.jar%23121!/ Service=ModLauncher Env=CLIENT
+[17:41:22] [pool-2-thread-1/INFO]: GL info: NVIDIA GeForce RTX 4060 Ti/PCIe/SSE2 GL version 4.6.0 NVIDIA 610.88, NVIDIA Corporation
+[17:41:22] [main/INFO]: Found mod file "client-1.21.1-20240808.144430-srg.jar" [locator: production client provider +net.neoforged:neoforge:21.1.268:client]
+[17:41:22] [main/INFO]: Found mod file "neoforge-21.1.268-universal.jar" [locator: PathBasedLocator[name=neoforge, paths=[C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\net\neoforged\neoforge\21.1.268\neoforge-21.1.268-universal.jar]], reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "aeronauticscompat-1.1.3.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "aeroworks-1.5.0.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "appleskin-neoforge-mc1.21-3.0.9.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "BetterF3-11.0.3-NeoForge-1.21.1 (1).jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "cbc_at_Neoforge_1.21.1_0.1.4c.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "CBCmoreshells-1.5.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "cloth-config-15.0.166-neoforge.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "cmparallelpipes-neoforge-2.0.2.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "create-1.21.1-6.0.10 (5).jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "create-aeronautics-bundled-1.21.1-1.3.3.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "create-aeronautics-lift-patch-1.1.0.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "create-circuit-board-1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "create-stockmarket-1.1.1+mc1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "create_aeronautics_transmission_linkage-0.2.9.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "create_connected-1.3.4-mc1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "create_copper_and_zinc-2.0.0-neoforge-1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "create_power_loader-2.0.5-mc1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "create_radar-5.1.3-1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "create_sky_village-0.0.38 NeoForge 1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "create_tweaked_controllers-1.21.1-1.2.7.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "create_ultimate_factory-2.2.4-neoforge-1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "createbigcannons-5.11.7+mc.1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "createdeco-2.1.3.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "createdeliveryrequired-1.0.2.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "createdieselgenerators-1.21.1-1.3.16.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "createliquidfuel-3.0.0-1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "createpropulsion-2.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "createredstonelinkgui-1.21.1-1.9.3.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge (1).jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "entity_texture_features-7.2.10-1.21-neoforge.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "escalated-1.3.2+mc.1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "etched-5.1.0 (4) (1).jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "interiors-1.21.1-neoforge-0.6.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "jei-1.21.1-neoforge-19.76.1.484.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "kaleidoscopetavern-1.2.0-neoforge+mc1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "kubejs-neoforge-2101.7.2-build.381.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "ldlib2-neoforge-1.21.1-2.2.50-all.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found gamelibrary file "mezz_config-1.21.1-neoforge-0.7.5-standalone.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "pipesnphysics-3.4.0.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "ponderjs-neoforge-1.21.1-2.4.0 (1).jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "ragdollified-neoforge-1.21.1-1.2.2.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "ragdollifiedpc-neoforge-1.21.1-0.2.3-BETA.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "ragdollifiedreactions-neoforge-1.21.1-0.1.3-BETA.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "rhino-2101.2.7-build.85.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "sable-neoforge-1.21.1-2.0.6.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "tacz-neoforge-1.21.1-1.2.0-hotfix2.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "tfmg-1.21.1-1.3.3a-community.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "voicechat-neoforge-1.21.1-2.6.22.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "VulkanMod-Reforged-0.3.5-ALPHA+1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "xaerominimap-neoforge-1.21.1-26.6.0.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "xaeroworldmap-neoforge-1.21.1-1.47.0.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:22] [main/INFO]: Found mod file "zarith-neoforge-1.21.1-0.4.0.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[17:41:23] [main/INFO]: Found 43 dependencies adding them to mods collection
+[17:41:23] [main/INFO]: Found gamelibrary file "mixinextras-neoforge-0.5.5.jar" [parent: neoforge-21.1.268-universal.jar, locator: jarinjar, reader: mod manifest]
+[17:41:23] [main/INFO]: Found library file "luaj-core-3.0.8-figura.jar" [parent: tacz-neoforge-1.21.1-1.2.0-hotfix2.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "jlayer-1.0.3.jar" [parent: etched-5.1.0 (4) (1).jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found gamelibrary file "dev.ryanhcode.sable.sable-sable_rapier-1.21.1-2.0.6.jar" [parent: sable-neoforge-1.21.1-2.0.6.jar, locator: jarinjar, reader: mod manifest]
+[17:41:23] [main/INFO]: Found library file "glsl-processor-0.2.3.jar" [parent: veil-neoforge-1.21.1-4.3.2.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found mod file "ponder-neoforge-1.0.82+mc1.21.1.jar" [parent: create-1.21.1-6.0.10 (5).jar, locator: jarinjar, reader: mod manifest]
+[17:41:23] [main/INFO]: Found library file "net.neoforged.neoforge-coremods-21.1.268.jar" [parent: neoforge-21.1.268-universal.jar, locator: jarinjar, reader: mod manifest]
+[17:41:23] [main/INFO]: Found library file "lwjgl-shaderc-3.3.3-natives-windows.jar" [parent: VulkanMod-Reforged-0.3.5-ALPHA+1.21.1.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "mae-1.1.4.jar" [parent: simplebedrockmodel-2.6.4-neoforge-mc1.21.1.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "bcel-6.6.1.jar" [parent: tacz-neoforge-1.21.1-1.2.0-hotfix2.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found mod file "dev.eriksonn.aeronautics.aeronautics-neoforge-1.21.1-1.3.3.jar" [parent: create-aeronautics-bundled-1.21.1-1.3.3.jar, locator: jarinjar, reader: mod manifest]
+[17:41:23] [main/INFO]: Found library file "luaj-jse-3.0.8-figura.jar" [parent: tacz-neoforge-1.21.1-1.2.0-hotfix2.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found mod file "xaerolib-neoforge-1.21.1-1.7.3.jar" [parent: xaeroworldmap-neoforge-1.21.1-1.47.0.jar, locator: jarinjar, reader: mod manifest]
+[17:41:23] [main/INFO]: Found library file "lwjgl-vma-3.3.3-natives-macos-arm64.jar" [parent: VulkanMod-Reforged-0.3.5-ALPHA+1.21.1.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "kotlin-stdlib-2.1.20.jar" [parent: ldlib2-neoforge-1.21.1-2.2.50-all.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found mod file "sable-companion-common-1.21.1-1.6.0.jar" [parent: createdieselgenerators-1.21.1-1.3.16.jar, locator: jarinjar, reader: mod manifest]
+[17:41:23] [main/INFO]: Found library file "lwjgl-vulkan-3.3.3-natives-macos-arm64.jar" [parent: VulkanMod-Reforged-0.3.5-ALPHA+1.21.1.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found mod file "flywheel-neoforge-1.21.1-1.0.6.jar" [parent: create-1.21.1-6.0.10 (5).jar, locator: jarinjar, reader: mod manifest]
+[17:41:23] [main/INFO]: Found mod file "simplebedrockmodel-2.6.4-neoforge-mc1.21.1.jar" [parent: tacz-neoforge-1.21.1-1.2.0-hotfix2.jar, locator: jarinjar, reader: mod manifest]
+[17:41:23] [main/INFO]: Found library file "commons-math3-3.6.1.jar" [parent: tacz-neoforge-1.21.1-1.2.0-hotfix2.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "yoga-1.0.0.jar" [parent: ldlib2-neoforge-1.21.1-2.2.50-all.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "taffy-1.1.5.jar" [parent: ldlib2-neoforge-1.21.1-2.2.50-all.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "lwjgl-shaderc-3.3.3.jar" [parent: VulkanMod-Reforged-0.3.5-ALPHA+1.21.1.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "lwjgl-shaderc-3.3.3-natives-linux.jar" [parent: VulkanMod-Reforged-0.3.5-ALPHA+1.21.1.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found mod file "veil-neoforge-1.21.1-4.3.2.jar" [parent: sable-neoforge-1.21.1-2.0.6.jar, locator: jarinjar, reader: mod manifest]
+[17:41:23] [main/INFO]: Found mod file "dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.3.3.jar" [parent: create-aeronautics-bundled-1.21.1-1.3.3.jar, locator: jarinjar, reader: mod manifest]
+[17:41:23] [main/INFO]: Found library file "lwjgl-vulkan-3.3.3.jar" [parent: VulkanMod-Reforged-0.3.5-ALPHA+1.21.1.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "lwjgl-vma-3.3.3-natives-linux.jar" [parent: VulkanMod-Reforged-0.3.5-ALPHA+1.21.1.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "lwjgl-vma-3.3.3-natives-macos.jar" [parent: VulkanMod-Reforged-0.3.5-ALPHA+1.21.1.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "commonmark-0.24.0.jar" [parent: create-stockmarket-1.1.1+mc1.21.1.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "lwjgl-vma-3.3.3.jar" [parent: VulkanMod-Reforged-0.3.5-ALPHA+1.21.1.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found mod file "better-advanced-tooltips-2101.1.0-build.1.jar" [parent: kubejs-neoforge-2101.7.2-build.381.jar, locator: jarinjar, reader: mod manifest]
+[17:41:23] [main/INFO]: Found library file "battery-2.0.0.jar" [parent: dynamic-fps-3.11.4+minecraft-1.21.0-neoforge (1).jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "molang-compiler-3.1.1.19.jar" [parent: veil-neoforge-1.21.1-4.3.2.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "lwjgl-vulkan-3.3.3-natives-macos.jar" [parent: VulkanMod-Reforged-0.3.5-ALPHA+1.21.1.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "lwjgl-shaderc-3.3.3-natives-macos-arm64.jar" [parent: VulkanMod-Reforged-0.3.5-ALPHA+1.21.1.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "animated-gif-lib-for-java-animated-gif-lib-1.7.jar" [parent: kubejs-neoforge-2101.7.2-build.381.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found gamelibrary file "Registrate-MC1.21-1.3.0+67.jar" [parent: create-1.21.1-6.0.10 (5).jar, locator: jarinjar, reader: mod manifest]
+[17:41:23] [main/INFO]: Found library file "lwjgl-vma-3.3.3-natives-windows.jar" [parent: VulkanMod-Reforged-0.3.5-ALPHA+1.21.1.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found library file "tiny-java-server-1.0.0-build.33.jar" [parent: kubejs-neoforge-2101.7.2-build.381.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: Found mod file "dev.ryanhcode.offroad.offroad-neoforge-1.21.1-1.3.3.jar" [parent: create-aeronautics-bundled-1.21.1-1.3.3.jar, locator: jarinjar, reader: mod manifest]
+[17:41:23] [main/INFO]: Found mod file "mezz_config-1.21.1-neoforge-0.7.5.jar" [parent: mezz_config-1.21.1-neoforge-0.7.5-standalone.jar, locator: jarinjar, reader: mod manifest]
+[17:41:23] [main/INFO]: Found library file "lwjgl-shaderc-3.3.3-natives-macos.jar" [parent: VulkanMod-Reforged-0.3.5-ALPHA+1.21.1.jar, locator: jarinjar]
+[17:41:23] [main/INFO]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		AeronauticsCompat 1.1.3 (aeronauticscompat)
+		AppleSkin 3.0.9+mc1.21 (appleskin)
+		Better Advanced Tooltips 2101.1.0-build.1 (betteradvancedtooltips)
+		BetterF3 11.0.3 (betterf3)
+		CBC Advanced Technology 0.1.4c-1.21.1 (cbc_at)
+		CBC Enhanced Shells 1.5.1 (cbc_enhanced_shells)
+		Cloth Config v15 API 15.0.166 (cloth_config)
+		Create 6.0.10 (create)
+		Create Aeronautics 1.3.3 (aeronautics_bundled)
+		Create Aeronautics 1.3.3 (aeronautics)
+		Create Aeronautics Lift Fix 1.0.0 (ldfix)
+		Create Aeronautics: Delivery Required 1.0.2 (createdeliveryrequired)
+		Create Aeronautics: Transmission & Linkage 0.2.9 (aeronautics_utility_objects)
+		Create Big Cannons 5.11.7 (createbigcannons)
+		Create Deco 2.1.3 (createdeco)
+		Create Diesel Generators 1.21.1-1.3.16 (createdieselgenerators)
+		Create Liquid Fuel 3.0.0-1.21.1 (createliquidfuel)
+		Create More: Parallel Pipes 2.0.2 (cmparallelpipes)
+		Create Offroad 1.3.3 (offroad)
+		Create Pipes n Physics 3.4.0 (pipesnphysics)
+		Create Propulsion: Simulated 2.1 (createpropulsion)
+		Create Simulated 1.3.3 (simulated)
+		Create Tweaked Controllers 1.21.1-1.2.7 (create_tweaked_controllers)
+		Create: Aeroworks 1.5.0 (aeroworks)
+		Create: Circuit Board 1.0.0 (createcircuitboard)
+		Create: Connected 1.3.4-mc1.21.1 (create_connected)
+		Create: Copper and Zinc 2.0.0 (create_copper_and_zinc)
+		Create: Escalated 1.3.2 (escalated)
+		Create: Interiors 0.6.1 (interiors)
+		Create: Power Loader 2.0.5-mc1.21.1 (create_power_loader)
+		Create: Radars 5.1.3-1.21.1 (create_radar)
+		Create: Redstone Link GUI 1.21.1-1.9.3 (createredstonelinkgui)
+		Create: Sky Village 0.0.38 (create_sky_village)
+		Create: Stock Market 1.1.1 (stockmarket)
+		Create: The Factory Must Grow 1.3.3a-community (tfmg)
+		Create: Ultimate Factory 2.2.4 (create_ultimate_factory)
+		Dynamic FPS 3.11.4 (dynamic_fps)
+		Entity Texture Features 7.2.10 (entity_texture_features)
+		Etched 5.1.0 (etched)
+		Flywheel 1.0.6 (flywheel)
+		Just Enough Items 19.76.1.484 (jei)
+		Kaleidoscope Tavern 1.2.0-neoforge+mc1.21.1 (kaleidoscope_tavern)
+		KubeJS 2101.7.2-build.381 (kubejs)
+		LowDragLib2 2.2.50 (ldlib2)
+		MezzConfig 0.7.5 (mezz_config)
+		Minecraft 1.21.1 (minecraft)
+		NeoForge 21.1.268 (neoforge)
+		Ponder 1.0.82+mc1.21.1 (ponder)
+		PonderJS 1.21.1-2.4.0 (ponderjs)
+		Ragdollified 1.2.2 (ragdollified)
+		Ragdollified Player Corpse 0.2.3-BETA (ragdollifiedpc)
+		Ragdollified Reactions 0.1.3-BETA (ragdollifiedreactions)
+		Rhino 2101.2.7-build.85 (rhino)
+		Ritchie's Projectile Library 2.1.2 (ritchiesprojectilelib)
+		Sable 2.0.6 (sable)
+		Sable Companion 1.6.0 (sablecompanion)
+		Simple Voice Chat 1.21.1-2.6.22 (voicechat)
+		SimpleBedrockModel 2.6.4-neoforge-mc1.21.1 (simplebedrockmodel)
+		Timeless & Classics Guns: Zero 1.2.0-hotfix2 (tacz)
+		Veil 4.3.2 (veil)
+		VulkanMod Reforged 0.3.5-ALPHA+1.21.1 (vulkanmod)
+		Xaero's Minimap 26.6.0 (xaerominimap)
+		Xaero's World Map 1.47.0 (xaeroworldmap)
+		XaeroLib 1.7.3 (xaerolib)
+		Zarith 0.4.0 (zarith)
+[17:41:23] [main/INFO]: Loading coremod script-engine for [xaeroworldmap, xaerominimap]
+[17:41:24] [main/INFO]: Compatibility level set to JAVA_17
+[17:41:24] [main/INFO]: Compatibility level set to JAVA_18
+[17:41:24] [main/INFO]: Compatibility level set to JAVA_21
+[17:41:24] [main/INFO]: Launching target 'forgeclient' with arguments [--version, north, --gameDir, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north, --assetsDir, C:\Users\Alexey\AppData\Roaming\.minecraft\assets, --uuid, 2624a2e5c88348a89bb740f14ada94e2, --username, Myhamorich228, --assetIndex, 17, --accessToken, ❄❄❄❄❄❄❄❄, --clientId, null, --xuid, null, --userType, mojang, --versionType, modified, --width, 925, --height, 530]
+[17:41:24] [main/WARN]: Reference map 'create_tweaked_controllers.refmap.json' for create_tweaked_controllers.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'aeronautics.refmap.json' for aeronautics.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'xaerolib.refmap.json' for xaerolib.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'tacz.refmap.json' for tacz.compat.acceleratedrendering.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'kaleidoscope_tavern.refmap.json' for kaleidoscope_tavern.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'xaeroworldmap.refmap.json' for xaeroworldmap.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'simulated.refmap.json' for simulated.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'createdieselgenerators.refmap.json' for createdieselgenerators.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'offroad.refmap.json' for offroad.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'create_connected.refmap.json' for create_connected.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'vulkanmod.refmap.json' for vulkanmod.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'tfmg.refmap.json' for tfmg.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/INFO]: Using Vanilla renderer mixins
+[17:41:24] [main/INFO]: Using Vanilla renderer mixins
+[AeronauticsCompat] Mod detection: sable=true etched=true waterframes=false citadel=false thick_air=false bnb=false simulated=true pneumaticcraft=false cobblemon=false storagedrawers=false chameleon=false camera=false
+[17:41:24] [main/WARN]: Reference map 'pipesnphysics.refmap.json' for pipesnphysics.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'pipesnphysics.refmap.json' for pipesnphysics.sable.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'simplebedrockmodel.refmap.json' for simplebedrockmodel.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'xaerominimap.refmap.json' for xaerohud.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'xaerominimap.refmap.json' for xaerominimap.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:24] [main/WARN]: Reference map 'CreateLiquidFuel.refmap.json' for createliquidfuel.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:25] [main/WARN]: Reference map 'createradar.refmap.json' for create_radar.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:25] [main/WARN]: Reference map 'create_power_loader.refmap.json' for create_power_loader.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:25] [main/WARN]: Reference map 'createpropulsion.refmap.json' for createpropulsion.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:41:25] [main/WARN]: Error loading class: xfacthd/framedblocks/common/blockentity/doubled/slab/FramedAdjustableDoubleBlockEntity (java.lang.ClassNotFoundException: xfacthd.framedblocks.common.blockentity.doubled.slab.FramedAdjustableDoubleBlockEntity)
+[17:41:25] [main/WARN]: @Mixin target xfacthd.framedblocks.common.blockentity.doubled.slab.FramedAdjustableDoubleBlockEntity was not found createbigcannons.mixins.json:compat.framedblocks.FramedAdjustableDoubleBlockEntityAccessor from mod createbigcannons
+[17:41:25] [main/WARN]: Error loading class: net/irisshaders/iris/pipeline/PipelineManager (java.lang.ClassNotFoundException: net.irisshaders.iris.pipeline.PipelineManager)
+[17:41:25] [main/WARN]: @Mixin target net.irisshaders.iris.pipeline.PipelineManager was not found veil.neoforge.mixins.json:client.perspective.iris.PipelineManagerMixin from mod veil
+[17:41:25] [main/WARN]: Error loading class: com/copycatsplus/copycats/content/copycat/slab/CopycatSlabBlock (java.lang.ClassNotFoundException: com.copycatsplus.copycats.content.copycat.slab.CopycatSlabBlock)
+[17:41:25] [main/WARN]: @Mixin target com.copycatsplus.copycats.content.copycat.slab.CopycatSlabBlock was not found create_connected.mixins.json:compat.CopycatBlockMixin from mod create_connected
+[17:41:25] [main/WARN]: Error loading class: com/copycatsplus/copycats/content/copycat/board/CopycatBoardBlock (java.lang.ClassNotFoundException: com.copycatsplus.copycats.content.copycat.board.CopycatBoardBlock)
+[17:41:25] [main/WARN]: @Mixin target com.copycatsplus.copycats.content.copycat.board.CopycatBoardBlock was not found create_connected.mixins.json:compat.CopycatBlockMixin from mod create_connected
+[17:41:25] [main/WARN]: Error loading class: me/jellysquid/mods/lithium/common/ai/pathing/PathNodeDefaults (java.lang.ClassNotFoundException: me.jellysquid.mods.lithium.common.ai.pathing.PathNodeDefaults)
+[17:41:25] [main/WARN]: Error loading class: org/mesdag/thr_dim_particle/client/TDPClient (java.lang.ClassNotFoundException: org.mesdag.thr_dim_particle.client.TDPClient)
+[17:41:25] [main/WARN]: Error loading class: org/mesdag/thr_dim_particle/client/TDPRenderType (java.lang.ClassNotFoundException: org.mesdag.thr_dim_particle.client.TDPRenderType)
+[17:41:25] [main/WARN]: Error loading class: gg/essential/gui/common/UI3DPlayer (java.lang.ClassNotFoundException: gg.essential.gui.common.UI3DPlayer)
+[17:41:25] [main/WARN]: @Mixin target gg.essential.gui.common.UI3DPlayer was not found vulkanmod.mixins.json:compatibility.essential.EssentialUI3DPlayerMixin from mod vulkanmod
+[17:41:25] [main/WARN]: Error loading class: io/github/manasmods/tensura/handler/client/OverlayHandler (java.lang.ClassNotFoundException: io.github.manasmods.tensura.handler.client.OverlayHandler)
+[17:41:25] [main/WARN]: @Mixin target io.github.manasmods.tensura.handler.client.OverlayHandler was not found vulkanmod.mixins.json:compatibility.tensura.TensuraOverlayHandlerMixin from mod vulkanmod
+[17:41:25] [main/WARN]: Error loading class: io/github/manasmods/tensura/client/screen/widgets/SimpleButton (java.lang.ClassNotFoundException: io.github.manasmods.tensura.client.screen.widgets.SimpleButton)
+[17:41:25] [main/WARN]: @Mixin target io.github.manasmods.tensura.client.screen.widgets.SimpleButton was not found vulkanmod.mixins.json:compatibility.tensura.TensuraSimpleButtonMixin from mod vulkanmod
+[17:41:25] [main/WARN]: Error loading class: net/raphimc/immediatelyfast/feature/core/BatchableBufferSource (java.lang.ClassNotFoundException: net.raphimc.immediatelyfast.feature.core.BatchableBufferSource)
+[17:41:25] [main/WARN]: Error loading class: net/irisshaders/batchedentityrendering/impl/FullyBufferedMultiBufferSource (java.lang.ClassNotFoundException: net.irisshaders.batchedentityrendering.impl.FullyBufferedMultiBufferSource)
+[17:41:25] [main/WARN]: Error loading class: net/irisshaders/iris/layer/InnerWrappedRenderType (java.lang.ClassNotFoundException: net.irisshaders.iris.layer.InnerWrappedRenderType)
+[17:41:25] [main/WARN]: Error loading class: net/irisshaders/iris/layer/OuterWrappedRenderType (java.lang.ClassNotFoundException: net.irisshaders.iris.layer.OuterWrappedRenderType)
+[17:41:25] [main/WARN]: Error loading class: dev/tr7zw/skinlayers/render/CustomizableModelPart (java.lang.ClassNotFoundException: dev.tr7zw.skinlayers.render.CustomizableModelPart)
+[17:41:25] [main/WARN]: Error loading class: riftyboi/cbcmodernwarfare/cannon_control/contraption/MountedMunitionsLauncherContraption (java.lang.ClassNotFoundException: riftyboi.cbcmodernwarfare.cannon_control.contraption.MountedMunitionsLauncherContraption)
+[17:41:25] [main/WARN]: Error loading class: riftyboi/cbcmodernwarfare/munitions/munitions_contraption_launcher/guidance/infrared_homing/InfraredSeekerGuidanceBlockEntity (java.lang.ClassNotFoundException: riftyboi.cbcmodernwarfare.munitions.munitions_contraption_launcher.guidance.infrared_homing.InfraredSeekerGuidanceBlockEntity)
+[17:41:26] [main/WARN]: Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$ScheduledForRemoval)
+[17:41:26] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+WARN StatusConsoleListener Error parsing URI C:\Users\Alexey\AppData\Roaming\.minecraft\assets\log_configs\client-1.12.xml
+WARN StatusConsoleListener Advanced terminal features are not available in this environment
+[17:41:27] [Datafixer Bootstrap/INFO] [mojang/DataFixerBuilder]: 229 Datafixer optimizations took 359 milliseconds
+[17:41:31] [Render thread/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/C:/Users/Alexey/AppData/Roaming/.minecraft/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23241!/assets/.mcassetsroot' uses unexpected schema
+[17:41:31] [Render thread/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/C:/Users/Alexey/AppData/Roaming/.minecraft/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23241!/data/.mcassetsroot' uses unexpected schema
+[17:41:31] [Render thread/INFO] [mojang/YggdrasilAuthenticationService]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[17:41:31] [Render thread/INFO] [minecraft/Minecraft]: Setting user: Myhamorich228
+[17:41:31] [Render thread/INFO] [minecraft/Minecraft]: Backend library: LWJGL version 3.3.3+5
+[17:41:32] [Render thread/INFO] [VulkanMod/]: Selecting Platform: WIN32
+[17:41:32] [Render thread/INFO] [VulkanMod/]: GLFW: 3.4.0 Win32 WGL Null EGL OSMesa VisualC DLL
+[17:41:32] [Render thread/INFO] [VulkanMod/]: VulkanMod: Intercepted OpenGL early window. Performing Vulkan handoff...
+[17:41:32] [Render thread/INFO] [VulkanMod/]: VulkanMod: Vulkan handoff complete. Fresh contextless window created.
+[17:41:32] [Render thread/INFO] [VulkanMod-GlEmulation/]: Installed emulated GL capabilities: 2376 functions registered, version=3.2.0 VulkanMod Compatibility, GL20=true, GL30=true, GL33=false
+[17:41:32] [Render thread/INFO] [VulkanMod/]: VulkanMod: WindowMixin initialization finished.
+[17:41:32] [Render thread/INFO] [VulkanMod/]: VulkanMod: RenderSystemMixin.initRenderer called.
+[17:41:32] [Render thread/INFO] [VulkanMod/]: VulkanMod: initVulkan starting...
+[17:41:32] [Render thread/INFO] [VulkanMod/]: VulkanMod: calling vkCreateInstance...
+[17:41:32] [Render thread/INFO] [VulkanMod/]: VulkanMod: vkCreateInstance succeeded; building instance capabilities...
+[17:41:32] [VulkanMod-InstanceInit/INFO] [VulkanMod/]: VulkanMod: instance init stack = 4096 KB.
+[17:41:32] [Render thread/INFO] [VulkanMod/]: VulkanMod: Instance created.
+[17:41:32] [Render thread/INFO] [VulkanMod/]: VulkanMod: Surface created.
+[17:41:32] [Render thread/INFO] [VulkanMod/]: VulkanMod: NVIDIA GeForce RTX 4060 Ti exposes 278 device extensions.
+[17:41:32] [Render thread/INFO] [VulkanMod/]: Selected Vulkan device: NVIDIA GeForce RTX 4060 Ti (Nvidia) driver 610.88.0.0 Vulkan 1.4.341 indirectDrawSupported=true fastIndirectDraw=true
+[17:41:32] [Render thread/INFO] [VulkanMod/]: VulkanMod: DeviceManager initialized.
+[17:41:32] [Render thread/INFO] [VulkanMod/]: VulkanMod: VMA created.
+[17:41:32] [Render thread/INFO] [VulkanMod/]: VulkanMod: SwapChain created.
+[17:41:32] [Render thread/INFO] [VulkanMod/]: VulkanMod: Renderer initialized.
+[17:41:32] [modloading-worker-0/INFO] [Create Deco/]: Registering items for Create Deco
+[17:41:32] [modloading-worker-0/INFO] [ne.ne.ne.co.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.268, for MC 1.21.1
+[17:41:32] [modloading-worker-0/INFO] [Veil/]: Veil is initializing.
+[17:41:32] [modloading-worker-0/INFO] [xa.li.XaeroLib/]: Registering common data for channel xaerolib:main!
+[17:41:33] [modloading-worker-0/INFO] [xa.li.XaeroLib/]: Registering client data for channel xaerolib:main!
+[17:41:33] [modloading-worker-0/INFO] [xa.li.XaeroLib/]: Loading primary common config for channel xaerolib:main!
+[17:41:33] [modloading-worker-0/INFO] [xa.li.XaeroLib/]: Loading server config profiles for channel xaerolib:main!
+[17:41:33] [modloading-worker-0/INFO] [xa.li.XaeroLib/]: Loading primary client config for channel xaerolib:main!
+[17:41:33] [modloading-worker-0/INFO] [xa.li.XaeroLib/]: Loading client config profiles for channel xaerolib:main!
+[17:41:33] [modloading-worker-0/INFO] [xa.ma.WorldMap/]: Registering common data for channel xaeroworldmap:main!
+[17:41:33] [modloading-worker-0/INFO] [xa.ma.WorldMap/]: Registering client data for channel xaeroworldmap:main!
+[17:41:33] [modloading-worker-0/INFO] [LowDragLib2/]: LowDragLib2 is initializing on platform: NeoForge
+[17:41:33] [modloading-worker-0/INFO] [xa.ma.WorldMap/]: Loading primary common config for channel xaeroworldmap:main!
+[17:41:33] [modloading-worker-0/INFO] [xa.ma.WorldMap/]: Loading server config profiles for channel xaeroworldmap:main!
+[17:41:33] [modloading-worker-0/INFO] [xa.ma.WorldMap/]: Loading primary client config for channel xaeroworldmap:main!
+[17:41:33] [modloading-worker-0/INFO] [xa.ma.WorldMap/]: Loading client config profiles for channel xaeroworldmap:main!
+[17:41:33] [modloading-worker-0/INFO] [Entity Texture Features/]: Loading Entity Texture Features, one of the mods ever made!
+[17:41:33] [modloading-worker-0/INFO] [stockmarket/]: [stockmarket] NeoForge entrypoint initialising
+[17:41:33] [modloading-worker-0/INFO] [stockmarket/]: [stockmarket] Common init running
+[17:41:33] [modloading-worker-0/INFO] [stockmarket/]: [NumismaticsCompat] Create: Numismatics present = false
+[17:41:33] [modloading-worker-0/INFO] [Ragdollified Reactions/]: Ragdollified Reactions loaded
+[17:41:33] [modloading-worker-0/INFO] [co.si.cr.Create/]: Create 6.0.10 initializing! Commit hash: ac0c444d9828da3453ae8cc65338e8de063286fb
+[17:41:33] [modloading-worker-0/INFO] [xa.hu.mi.MinimapLogs/]: Xaero's Minimap: World Map found!
+[17:41:33] [modloading-worker-0/INFO] [xa.hu.mi.MinimapLogs/]: No Optifine!
+[17:41:33] [modloading-worker-0/INFO] [xa.hu.mi.MinimapLogs/]: Xaero's Minimap: No Vivecraft!
+[17:41:33] [modloading-worker-0/INFO] [xa.co.HudMod/]: Registering common data for channel xaerominimap:main!
+[17:41:33] [modloading-worker-0/INFO] [cr.CreateSkyVillageMod/]: Initialized create_sky_village on NeoForge 0.0.38.
+[17:41:33] [modloading-worker-0/INFO] [xa.co.HudMod/]: Registering client data for channel xaerominimap:main!
+[17:41:33] [modloading-worker-0/INFO] [xa.co.HudMod/]: Loading primary common config for channel xaerominimap:main!
+[17:41:33] [modloading-worker-0/INFO] [xa.co.HudMod/]: Loading server config profiles for channel xaerominimap:main!
+[17:41:33] [modloading-worker-0/INFO] [xa.co.HudMod/]: Loading primary client config for channel xaerominimap:main!
+[17:41:33] [modloading-worker-0/INFO] [xa.co.HudMod/]: Loading client config profiles for channel xaerominimap:main!
+[17:41:33] [modloading-worker-0/INFO] [io.gi.il.cr.CreateDeliveryRequired/]: Create Aeronautics: Delivery Required LDLib2 integration loaded
+[17:41:33] [modloading-worker-0/INFO] [io.gi.il.cr.CreateDeliveryRequired/]: LDLib2 integration initialized for createdeliveryrequired
+[17:41:33] [modloading-worker-0/INFO] [me.tr.be.BetterF3NeoForge/]: [BetterF3] Starting...
+[17:41:33] [modloading-worker-0/INFO] [me.tr.be.BetterF3NeoForge/]: [BetterF3] Loading...
+[17:41:33] [modloading-worker-0/INFO] [me.tr.be.BetterF3NeoForge/]: [BetterF3] All done!
+[17:41:33] [modloading-worker-0/INFO] [me.je.li.lo.PluginCaller/]: Sending ConfigManager...
+[17:41:33] [modloading-worker-0/INFO] [me.je.li.lo.PluginCaller/]: Sending ConfigManager took 1.529 milliseconds
+[17:41:33] [modloading-worker-0/INFO] [KubeJS/]: Loading vanilla registries...
+[17:41:33] [modloading-worker-0/INFO] [KubeJS/]: Looking for KubeJS plugins...
+[17:41:33] [modloading-worker-0/INFO] [KubeJS/]: Found plugin source kubejs
+[17:41:33] [modloading-worker-0/WARN] [KubeJS/]: Plugin dev.latvian.mods.kubejs.integration.architectury.ArchitecturyIntegration does not have required mod 'architectury' loaded, skipping
+[17:41:33] [modloading-worker-0/INFO] [KubeJS/]: Found plugin source createdieselgenerators
+[17:41:33] [modloading-worker-0/INFO] [KubeJS/]: Found plugin source ldlib2
+[17:41:33] [modloading-worker-0/INFO] [KubeJS/]: Found plugin source ponderjs
+[17:41:33] [modloading-worker-0/INFO] [KubeJS/]: Found plugin source createpropulsion
+[17:41:33] [modloading-worker-0/INFO] [KubeJS/]: Done in 14.97 ms
+[17:41:34] [modloading-worker-0/INFO] [KubeJS Startup/]: startup_scripts:main.js#2: Hello, World! (Loaded startup example script)
+[17:41:34] [modloading-worker-0/INFO] [KubeJS Startup/]: Loaded script startup_scripts:main.js in 0.018 s
+[17:41:34] [modloading-worker-0/INFO] [KubeJS Startup/]: Loaded 1/1 KubeJS startup scripts in 0.499 s with 0 errors and 0 warnings
+[17:41:34] [modloading-worker-0/INFO] [KubeJS Client/]: Loaded script client_scripts:cdr_contractor_ponder.js in 0.011 s
+[17:41:34] [modloading-worker-0/INFO] [KubeJS Client/]: Loaded script client_scripts:cdr_market_ponder.js in 0.003 s
+[17:41:34] [modloading-worker-0/INFO] [KubeJS Client/]: Loaded script client_scripts:cdr_p2p_ponder.js in 0.005 s
+[17:41:34] [modloading-worker-0/INFO] [KubeJS Client/]: client_scripts:main.js#2: Hello, World! (Loaded client example script)
+[17:41:34] [modloading-worker-0/INFO] [KubeJS Client/]: Loaded script client_scripts:main.js in 0.0 s
+[17:41:34] [modloading-worker-0/INFO] [KubeJS Client/]: Loaded 4/4 KubeJS client scripts in 0.098 s with 0 errors and 0 warnings
+[17:41:34] [modloading-worker-0/INFO] [KubeJS Startup/]: Validated 0 files in kubejs/assets/ in 1ms
+[17:41:34] [modloading-worker-0/INFO] [KubeJS Startup/]: Validated 0 files in kubejs/data/ in 0ms
+Here I am!
+[VersionManager] Refreshing versions locally...
+[VersionManager] Versions has been refreshed (24 ms)
+[Launcher] Launcher exited.
+[Launcher] Minecraft closed with exit code: -805306369
+Starting garbage collector: 84 / 224 MB
+Garbage collector completed: 66 / 224 MB
+flush now
+[Launcher] [Crash] Signature "PermGen error" matches!
+[Crash] Signature "PermGen error" matches!
+[Launcher] [Crash] Crash has been recognized!
+[Crash] Crash has been recognized!
+flush now
+log request:  https://securelogger.net/save/log?clientType=USER_CODE&version=2.939
+flush now
